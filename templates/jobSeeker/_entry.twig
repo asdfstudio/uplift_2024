@@ -1,0 +1,93 @@
+{% extends "index.twig" %}
+
+{% set heroImage = entry.eventsImageHero.one() %}
+{% set historyBoxImage02 = entry.historyBoxImage02.one() %}
+{% set historyBoxImage03 = entry.historyBoxImage03.one() %}
+
+{% block content %}
+<div id="content">
+        <div class="homeSLiderContainer-events">
+           
+        </div>
+
+        <div class="boxLayout">
+            {# boxImage03 #}
+            <div class="boxContainer">
+                <img src="{{historyBoxImage03.url}}" alt="Impact" class="image">
+            </div>
+            {# box03 #}
+            {%
+                include "components/_box.twig" with {
+                    background: "#FFF",
+                    titleColor: "#22AE49",
+                    infoColor: "#000",
+                    title: "null",
+                    titleSmall: entry.historyBox03Title,
+                    info: entry.seekersQueInfo,
+                    button: "",
+                    position: "right",
+                    herf: "",
+                    hash: "",
+                    makeGift: "",
+                    target: "",
+                    casing: "",
+                    buttonWidth : ""
+                }
+            %}
+        </div>
+
+        <div class="boxLayout">
+            {# box03 #}
+            <div class="box3MobileSwap-history">
+                {%
+                    include "components/_boxHistory1.twig" with {
+                        background: "#22AE49",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: entry.historyBox02Title,
+                        info: entry.historyBox03Info,
+                        info2: entry.historyBox02Info,
+                        button1: "",
+                        button2: "",
+                        button1Des: "",
+                        button2Des: "",
+                        position: "left",
+                        type: ""
+                    }
+                %}
+                {# boxImage02 #}
+                <div class="boxContainer">
+                    <img src="{{historyBoxImage02.url}}" alt="Impact" class="image">
+                </div>
+            </div>
+        </div>
+
+        <div>
+            {%
+                include "components/_homeCommentsSlider.twig" with {
+                    title: "Success Stories"
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+
+        <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+
+
+    </div>
+{% endblock %}

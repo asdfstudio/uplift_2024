@@ -1,0 +1,100 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}/style/commentsSlider.css" type="text/css">
+{% endblock %}
+
+<div class="commentsSliderContainer">
+    <div class="commentsSliderBox">
+        <a id="left" class="prev">&#10094;</a>
+        <a id="right" class="next">&#10095;</a>
+    </div>
+
+    <div class="commentswrapper">
+        <div class="commentscarousel">
+            <div class="commentsboxLayout">
+                {% for commentsSlider in entry.onlyCommentsSlider.all() %}
+                    <div class="commentsSliderJS">
+                        {%
+                            include "components/_boxCommentsSlider.twig" with {
+                                background: loop.index is odd ? "rgba(0, 170, 231, 0.08)" : "rgba(0, 170, 231, 0.19)",
+                                infoColor: "#000",
+                                comments: commentsSlider.commentsText,
+                                commentsOwner: commentsSlider.commentsRef,
+                                ref: commentsSlider.commentsRef2,
+                            }
+                        %}
+                    </div>
+                {% endfor %}
+          </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const carousel = document.querySelector(".commentsboxLayout"),
+        arrowIcons = document.querySelectorAll(".commentsSliderBox a");
+    let startTouchX, startTouchY, isDragging = false;
+
+    const showHideIcons = () => {
+        let scrollWidth = carousel.scrollWidth - carousel.clientWidth;
+        arrowIcons[0].style.display = carousel.scrollLeft === 0 ? "none" : "block";
+        arrowIcons[1].style.display = carousel.scrollLeft >= scrollWidth ? "none" : "block";
+    }
+
+    arrowIcons.forEach(icon => {
+        icon.addEventListener("click", () => {
+            let firstImgWidth = carousel.firstElementChild.clientWidth + 14;
+            scrollWithAnimation(carousel, icon.id == "left" ? -firstImgWidth : firstImgWidth, 500); // 500 milliseconds animation duration
+        });
+    });
+
+    carousel.addEventListener("touchstart", (e) => {
+        startTouchX = e.touches[0].clientX;
+        startTouchY = e.touches[0].clientY;
+        isDragging = false; // reset isDragging on touchstart
+    });
+
+    carousel.addEventListener("touchmove", (e) => {
+        if (!isDragging) {
+            let touchX = e.touches[0].clientX;
+            let touchY = e.touches[0].clientY;
+            let deltaX = startTouchX - touchX;
+            let deltaY = startTouchY - touchY;
+
+            if (Math.abs(deltaX) > Math.abs(deltaY) * 2) {
+                // Horizontal scrolling
+                e.preventDefault();
+                carousel.scrollLeft += deltaX;
+                showHideIcons();
+                isDragging = true;
+            }
+        }
+    });
+
+    document.addEventListener("mouseup", () => {
+        isDragging = false;
+    });
+
+    function scrollWithAnimation(element, scrollAmount, duration) {
+        const start = element.scrollLeft;
+        const startTime = performance.now();
+
+        function animate(currentTime) {
+            const elapsed = currentTime - startTime;
+
+            element.scrollLeft = easeInOutCubic(elapsed, start, scrollAmount, duration);
+
+            if (elapsed < duration) {
+                requestAnimationFrame(animate);
+            }
+        }
+
+        function easeInOutCubic(t, b, c, d) {
+            t /= d / 2;
+            if (t < 1) return c / 2 * t * t * t + b;
+            t -= 2;
+            return c / 2 * (t * t * t + 2) + b;
+        }
+
+        requestAnimationFrame(animate);
+    }
+</script>

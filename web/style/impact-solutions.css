@@ -1,0 +1,178 @@
+.Contentimpact,
+  .Parmenenobsimpact {
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+
+.SingleRowimpact {
+  display: flex;
+  flex-direction: column;
+}
+.SingleBoxTitleimpact {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  text-transform: uppercase;
+}
+@media screen and (min-width: 768px) {
+  .SingleBoxTitleimpact {
+    font-size: 28px;
+  }
+}
+
+.SingleBoxDescimpact {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+}
+
+.SingleRowimpact:nth-child(1) .SingleBoximpact:nth-child(1) {
+  background-color: #23AE4A;
+  color: #fff;
+}
+
+.SingleRowimpact:nth-child(1) .SingleBoximpact:nth-child(2) {
+  background-color: #017D3D;
+  color: #fff;
+}
+
+.SingleRowimpact:nth-child(2) .SingleBoximpact:nth-child(1) {
+  background-color: #12502A !important;
+  color: #fff ;
+}
+
+.SingleRowimpact:nth-child(2) .SingleBoximpact:nth-child(2) {
+  background-color: #23AE4A;
+  color: #fff;
+}
+
+
+
+.SingleRowimpact .SingleBoximpact {
+  flex: 1;
+  height: 335px;
+  width: 660px;
+  box-sizing: border-box;
+}
+
+.SingleBoximpact {
+  padding: 44px 16px;
+}
+
+.SingleBoximpact p {
+  margin: 0;
+}
+
+
+
+/* handle grid for tablet section */
+@media screen and (min-width: 768px) {
+  .SingleRowimpact {
+    display: flex;
+    flex-direction: row;
+  }
+  .SingleBoximpact {
+    padding: 74px 30px;
+  }
+}
+
+.SingleBoxTitleimpact {
+  margin-bottom: 16px !important;
+}
+
+/* handle grid for large section */
+@media screen and (min-width: 1440px) {
+  .SingleRowimpact {
+    display: flex;
+  }
+
+  .SingleRowimpact .SingleBoximpact {
+    flex: 1;
+  }
+
+  .SingleBoximpact {
+    padding: 74px 86px;
+  }
+
+  .SingleBoximpact p {
+    margin: 0;
+  }
+  
+  .SingleBoxTitleimpact {
+    text-align: center;
+    font-family: Roboto;
+    font-size: 34px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-bottom: 25px !important;
+  }
+
+  .SingleBoxDescimpact {
+    text-align: center;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    padding: 0;
+  }
+
+  .SingleRowimpact:nth-child(1) .SingleBoximpact:nth-child(1) {
+    background-color: #23AE4A;
+    color: #fff;
+  }
+  
+  .SingleRowimpact:nth-child(1) .SingleBoximpact:nth-child(2) {
+    background-color: #017D3D;
+    color: #fff;
+  }
+  
+  .SingleRowimpact:nth-child(2) .SingleBoximpact:nth-child(1) {
+    background-color: #12502A !important;
+    color: #fff ;
+  }
+  
+  .SingleRowimpact:nth-child(2) .SingleBoximpact:nth-child(2) {
+    background-color: #23AE4A;
+    color: #fff;
+  }
+
+ 
+}
+
+/* adjust widths of the desc texts  */
+.SingleRowimpact:nth-child(1)
+  .SingleBoximpact:nth-child(2)
+  .SingleBoxDescimpact {
+  max-width: 342px;
+  margin: 0 auto;
+}
+
+.SingleRowimpact:nth-child(2)
+  .SingleBoximpact:nth-child(1)
+  .SingleBoxDescimpact {
+  max-width: 364px;
+  margin: 0 auto;
+}
+
+.SingleRowimpact:nth-child(2)
+  .SingleBoximpact:nth-child(2)
+  .SingleBoxDescimpact {
+  max-width: 492px;
+  margin: 0 auto;
+}
+
+.SingleRowimpact:nth-child(3)
+  .SingleBoximpact:nth-child(2)
+  .SingleBoxDescimpact {
+  margin: 0 auto;
+  max-width: 492px;
+}

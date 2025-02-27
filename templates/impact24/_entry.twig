@@ -1,0 +1,412 @@
+{% extends "index.twig" %}
+{% set heroImage = '../../web/images/Rectangle Copy.png' %}
+
+{% block content %}
+<div id="content">
+    <div class="homeSLiderContainer">
+        <div class="homeSLider">
+                <div class="leftContainer"
+                style="
+                        background-image: url('{{siteUrl}}/assets/images/homeDesign.png');
+                        -webkit-background-size: cover;
+                        -moz-background-size: cover;
+                        -o-background-size: cover;
+                        background-size: cover;
+                    ">
+                    <div class="topContainer">
+                        <div class="topContainerTitle">
+                            <P>2024 Impact
+                        <br><b>Report</b></P>
+                        </div>
+                        <div class="topContainerButton">
+                        {% set primaryButtonDestination = "" %}
+                            <a 
+                                href="#" 
+                            >
+                                {%
+                                    include "components/_primaryButton.twig" with {
+                                        name: "ABOUT US",
+                                        buttonWidth: ""
+                                    }
+                                %}
+                            </a>
+                            <a 
+                                href="#" target="_blank"
+                            >
+                                {%
+                                    include "components/_transfromButton.twig" with {
+                                        name: "IMPACT REPORT"
+                                    }
+                                %}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="rightContainer">
+                    <img src="{{siteUrl}}/images/Rectangle Copy.png" alt="Impact" class="image">
+
+                </div>
+        </div>
+    </div>
+
+        
+    <div class="bannerimpact" style="background-color: #007C3C">
+                <div>
+                <p>As we reflect on 2024, our hearts are filled with immense appreciation. Last year was a testament to the power of unity, and compassion, and demonstrates the remarkable outcomes that hard work, determination, and self-sufficiency can achieve. In a climate often marked by division, Uplift Northwest, formerly known as the Millionair Charity Club, has witnessed the incredible strength of communities coming together to lift one another. From launching innovative programs to expanding our impact, 2024 was a year of growth and transformation. Last November, we proudly introduced the RISE program—Roadmap to Independence and Sustained Employment—a four-week cohort model curriculum designed to empower individuals facing poverty and homelessness. The RISE program embodies our commitment to providing critical workplace navigation skills integrated with supportive services, including case management and basic needs assistance. It reflects our dedication to helping individuals develop the practical skills and self-reliance needed to achieve lasting employment and independence. Team Uplift Northwest has impacted lives across the region, engaging in vital efforts such as graffiti and litter abatement, workforce training, and direct job placements. We are especially proud of the partnerships we’ve forged with local businesses, civic groups, and community leaders. With the support of strong partners like you, together we are empowering individuals to overcome barriers and embrace the opportunities that come with employment and self-sufficiency. During 2024, we also celebrated the success of our Empowerment Luncheon at historic SoDo Park, a venue that highlights our commitment to honoring tradition while innovating for the future. The 3rd Annual Empowerment Luncheon brought together hundreds of supporters who share our belief in the value of training, education, income generation, and the potential of every individual to discover their own career path. Through the generosity of our community, Uplift Northwest raised critical funds to sustain and expand our programs. At Uplift Northwest, we believe in amplifying the voices of those we serve. Their stories inspire us daily, reminding us why our work is imperative. This year, we featured these voices through compelling narratives, videos, and community events. These stories underscore the collective power of hope, perseverance, and community. Looking ahead, we remain committed to ensuring that every voice matters. We will provide opportunities for underserved populations to thrive, challenge the status quo, disrupt the cycle of poverty, and foster a culture of perseverance and self-reliance, creating opportunities for individuals to achieve independence and success. With your continued support, we are confident that the coming year will bring even greater impact. On behalf of Team Uplift Northwest, thank you for standing with us. Your partnership is invaluable, and together, we are creating a brighter, more equitable Puget Sound region for the next generation.</p>
+                </div>
+                <div></div>
+                <div>
+                    <img src="{{siteUrl}}/images/Rectangle 35.png" alt="Impact" class="image">
+                </div>
+                
+                <div class="signflex">
+                    <div>
+                        <div>
+                            <img src="{{siteUrl}}/images/Rectangle1.svg" alt="Impact" class="image">
+                        </div>
+
+                        <div>
+                            <p>Kevin Kennedy<br>Uplift Northwest Board President</p>
+                        </div>
+                    
+                        
+                    </div>
+                    <div>
+                        <div>
+                            <img src="{{siteUrl}}/images/Rectangle2.svg" alt="Impact" class="image">
+                        </div>
+
+                        <div>
+                            <p>Gina Hall<br>Uplift Northwest CEO</p>
+                        </div>
+                    
+                        
+                    </div>
+                    <div>
+                        <img src="{{siteUrl}}/images/Rectangle.svg" alt="Impact" class="image">
+                    </div>
+                </div>
+ 
+    </div>
+    <div id="Our-PandE">
+            {%
+                include "components/_titleBelt.twig" with {
+                    title: "EMPOWERMENT THROUGH EMPLOYEEMENT",
+                }
+            %}
+    </div>
+    <div class="imageblock">
+        <img src="{{siteUrl}}/images/Rectangle 38.png" alt="Impact" class="image ">
+    </div>
+
+    {# <div id="Our-PandE">
+            {%
+                include "components/_titleBelt.twig" with {
+                    info: "Work gives us dignity, purpose, and the power to change lives— not just our own, but entire communities.",
+                }
+            %}
+    </div> #}
+
+    <div id="Our-PandE">
+            {%
+                include "components/_titleBeltgreen.twig" with {
+                    title: "EMPOWERMENT THROUGH EMPLOYEEMENT",
+                }
+            %}
+        </div>
+    <div>
+            {# row 1 #}
+            <div class="SingleRowimpact">
+                <div class="SingleBoximpact">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Rectangleicon1.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpact">
+                        CERTIFICATION EARNED
+                    </p>
+                    <p class="SingleBoxDescimpact">
+                       358
+                    </p>
+                </div> 
+
+                <div class="SingleBoximpact">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Rectangleicon2.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpact">
+                        CLASS ATTENDEES
+                    </p>
+                    <p class="SingleBoxDescimpact">
+                        358
+                    </p>
+                </div>  
+
+                 
+            </div>
+
+            {# row 2 #}
+            <div class="SingleRowimpact">
+                <div class="SingleBoximpact">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Rectangleicon3.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpact">
+                        HOURS OF COMPUTER ACCESS
+                    </p>
+                    <p class="SingleBoxDescimpact">
+                        358
+                    </p>
+                </div>    
+
+                <div class="SingleBoximpact">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Rectangleicon4.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpact">
+                        LAPTOPS PROVIDED
+                    </p>
+                    <p class="SingleBoxDescimpact">
+                       358
+                    </p>
+                </div> 
+            </div>
+
+            
+    </div>
+    <div class="boxLayout riseIncentives">
+
+            <div class="boxContainer">
+                <img src="{{siteUrl}}/images/Rectangle 3.png" alt="Impact" class="image">
+            </div>
+
+
+
+
+            {% if entry.riseApplicationStatus == 1 %}
+               {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#007C3C",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox2Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox2Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#007C3C",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: "RISE (ROADMAP TO INDEPENDENT AND SUSTAINED EMPLOYMENT)",
+                        titleSmall: "null",
+                        info: "RISE provides employment preparedness training in a cohort model that fosters a sense of community and encourages peer-to-peer learning and support over the course of four weeks of training. Each participant builds foundational workplace skills, gains basic digital literacy skills for job searching, receives employment readiness support, and works with a case manager to identify needs and access support services.",
+                        button: entry.risePageButtonText,
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+            {% endif %}
+
+
+    </div>
+
+    <div class="boxLayout impact">
+            <div class="boxContainer">
+                <img src="{{siteUrl}}/images/JHP-pic.png" alt="Impact" class="image">
+            </div>
+
+           {% if entry.riseApplicationStatus == 1 %}
+               {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#007C3C",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox2Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox2Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#007C3C",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: "Our Impact",
+                        titleSmall: "null",
+                        info: "Meet John, a proud graduate of the RISE program and the honored class speaker at his cohort's graduation. While working with ULNW’s case manager, John learned about our innovative teaching model and decided to enroll. “I gained so much knowledge about active listening and conflict management,” John shared—skills he plans to use in his goal of becoming a store manager. 
+“I have so much more confidence now, and the cohort model gave me a network of friends who continue to support one another.” ",
+                        button: entry.risePageButtonText,
+                        position: "right",
+                        herf: "",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+            {% endif %}
+
+            
+           
+          
+    </div>
+    <div className>
+        <div class="bannerimpact" style="background-color: #008CBE">
+                <div>
+                <p>As we reflect on 2024, our hearts are filled with immense appreciation. Last year was a testament to the power of unity, and compassion, and demonstrates the remarkable outcomes that hard work, determination, and self-sufficiency can achieve. In a climate often marked by division, Uplift Northwest, formerly known as the Millionair Charity Club, has witnessed the incredible strength of communities coming together to lift one another. From launching innovative programs to expanding our impact, 2024 was a year of growth and transformation. Last November, we proudly introduced the RISE program—Roadmap to Independence and Sustained Employment—a four-week cohort model curriculum designed to empower individuals facing poverty and homelessness. The RISE program embodies our commitment to providing critical workplace navigation skills integrated with supportive services, including case management and basic needs assistance. It reflects our dedication to helping individuals develop the practical skills and self-reliance needed to achieve lasting employment and independence. Team Uplift Northwest has impacted lives across the region, engaging in vital efforts such as graffiti and litter abatement, workforce training, and direct job placements. We are especially proud of the partnerships we’ve forged with local businesses, civic groups, and community leaders. With the support of strong partners like you, together we are empowering individuals to overcome barriers and embrace the opportunities that come with employment and self-sufficiency. During 2024, we also celebrated the success of our Empowerment Luncheon at historic SoDo Park, a venue that highlights our commitment to honoring tradition while innovating for the future. The 3rd Annual Empowerment Luncheon brought together hundreds of supporters who share our belief in the value of training, education, income generation, and the potential of every individual to discover their own career path. Through the generosity of our community, Uplift Northwest raised critical funds to sustain and expand our programs. At Uplift Northwest, we believe in amplifying the voices of those we serve. Their stories inspire us daily, reminding us why our work is imperative. This year, we featured these voices through compelling narratives, videos, and community events. These stories underscore the collective power of hope, perseverance, and community. Looking ahead, we remain committed to ensuring that every voice matters. We will provide opportunities for underserved populations to thrive, challenge the status quo, disrupt the cycle of poverty, and foster a culture of perseverance and self-reliance, creating opportunities for individuals to achieve independence and success. With your continued support, we are confident that the coming year will bring even greater impact. On behalf of Team Uplift Northwest, thank you for standing with us. Your partnership is invaluable, and together, we are creating a brighter, more equitable Puget Sound region for the next generation.</p>
+                </div>
+                <div></div>
+                
+ 
+    </div>
+    </div>
+    <div class="bannerimpact" style="background-color: #005E2C">
+                <div>
+                <p>Job Placement and Stability: Hundreds of individuals gain employment each year, with many transitioning to permanent positions in high-demand industries.Economic Contributions:  The ESE generates significant revenue that supports the local economy through wages, business partnerships, and community improvement projects.Social Equity: By providing equitable opportunities, the ESE addresses disparities and creates a more inclusive workforce.Community Benefits: The community benefits greatly when individuals, particularly those experiencing poverty, are provided with opportunities to work. Employment fosters economic stability, reduces reliance on social services, and empowers individuals to contribute meaningfully to their communities. It creates a ripple effect, improving quality of life, fostering pride and self-reliance, and strengthening the overall fabric of the community..In Puget Sound, Uplift Northwest’s ESE stands as a powerful example of how social enterprise can drive meaningful change—not just for individuals, but for entire communities. Together, we’re creating a future where everyone has the opportunity to thrive.</p>
+                </div>
+                <div></div>
+                
+ 
+    </div>
+
+    <div id="Our-PandE">
+            {%
+                include "components/_titleBelt.twig" with {
+                    title: "EMPLOYER PARTNERS",
+                }
+            %}
+    </div>
+    <div class="boxLayout impact">
+            <div class="boxContainer2">
+                <img src="{{siteUrl}}/images/Rectangle.png" alt="Impact" class="image">
+            </div>
+
+            {% if entry.riseApplicationStatus == 1 %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#00AAE7",
+                        titleColor: "#005E2C",
+                        infoColor: "#000",
+                        title: entry.riseInfoBox1Title,
+                        titleSmall: "null",
+                        info: entry.riseInfoBox1Description,
+                        button: "APPLY",
+                        position: "right",
+                        herf: "https://www.tfaforms.com/5151579",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+                        
+            {% else %}
+                {%
+                    include "components/_boxWithCenteredText.twig" with {
+                        background: "#00AAE7",
+                        titleColor: "#FFF",
+                        infoColor: "#FFF",
+                        title: "Our Impact",
+                        titleSmall: "null",
+                        info: "Pedro Yamasaki, Senior Director of Operations at the Landmark Event Company, is no stranger to giving back to the community. His team has hosted coat drives and brunches for Uplift Northwest participants, demonstrating their commitment to social responsibility. But it was their decision to partner with Uplift Northwest for staffing needs that truly deepened their impact on the lives of individuals facing poverty and unemployment.One story that stands out for Pedro is that of Dennis, who joined Landmark’s dishwashing team through Uplift Northwest. “Dennis quickly caught our attention with his exceptional work ethic, attention to detail, and reliability,” Pedro shared. “He’s the kind of worker every company dreams of. We have plans to transition Dennis into a more permanent role as a prep and event chef. He’s proof of what’s possible when someone is given the chance to shine.”
+For Landmark Event Company, the partnership with Uplift Northwest isn’t just about meeting staffing needs— it’s about aligning with their values. “We truly believe in their mission to empower individuals and address important community issues,” Pedro explained. “They provide reliable workers who are eager to help, and that’s exactly what we need in the fast-paced events industry. Second chances are powerful, and we’re proud to be part of that journey.”",
+                        button: entry.risePageButtonText,
+                        position: "right",
+                        herf: "#",
+                        hash: "",
+                        makeGift: "",
+                        target: "_blank",
+                        casing: "",
+                        buttonWidth : ""
+                    }
+                %}
+            {% endif %}
+
+            
+           
+          
+    </div>
+    <div className>
+        <div class="bannerimpact" style="background-color: #026F96">
+                <div>
+                <p>As we reflect on 2024, our hearts are filled with immense appreciation. Last year was a testament to the power of unity, and compassion, and demonstrates the remarkable outcomes that hard work, determination, and self-sufficiency can achieve. In a climate often marked by division, Uplift Northwest, formerly known as the Millionair Charity Club, has witnessed the incredible strength of communities coming together to lift one another. From launching innovative programs to expanding our impact, 2024 was a year of growth and transformation. Last November, we proudly introduced the RISE program—Roadmap to Independence and Sustained Employment—a four-week cohort model curriculum designed to empower individuals facing poverty and homelessness. The RISE program embodies our commitment to providing critical workplace navigation skills integrated with supportive services, including case management and basic needs assistance. It reflects our dedication to helping individuals develop the practical skills and self-reliance needed to achieve lasting employment and independence. Team Uplift Northwest has impacted lives across the region, engaging in vital efforts such as graffiti and litter abatement, workforce training, and direct job placements. We are especially proud of the partnerships we’ve forged with local businesses, civic groups, and community leaders. With the support of strong partners like you, together we are empowering individuals to overcome barriers and embrace the opportunities that come with employment and self-sufficiency. During 2024, we also celebrated the success of our Empowerment Luncheon at historic SoDo Park, a venue that highlights our commitment to honoring tradition while innovating for the future. The 3rd Annual Empowerment Luncheon brought together hundreds of supporters who share our belief in the value of training, education, income generation, and the potential of every individual to discover their own career path. Through the generosity of our community, Uplift Northwest raised critical funds to sustain and expand our programs. At Uplift Northwest, we believe in amplifying the voices of those we serve. Their stories inspire us daily, reminding us why our work is imperative. This year, we featured these voices through compelling narratives, videos, and community events. These stories underscore the collective power of hope, perseverance, and community. Looking ahead, we remain committed to ensuring that every voice matters. We will provide opportunities for underserved populations to thrive, challenge the status quo, disrupt the cycle of poverty, and foster a culture of perseverance and self-reliance, creating opportunities for individuals to achieve independence and success. With your continued support, we are confident that the coming year will bring even greater impact. On behalf of Team Uplift Northwest, thank you for standing with us. Your partnership is invaluable, and together, we are creating a brighter, more equitable Puget Sound region for the next generation.</p>
+                </div>
+                <div></div>
+           <div class="imageblock">
+        <img src="{{siteUrl}}/images/Rectangle 21.png" alt="Impact" class="image ">
+    </div>     
+ 
+    </div>
+    </div>
+    <div id="Our-PandE">
+            {%
+                include "components/_titleBeltgreen.twig" with {
+                    title: "FINANCIAL OVERVIEW",
+                }
+            %}
+    </div>
+
+    <div className>
+        <div class="bannerimpact" style="background-color: #026F96">
+                <div>
+                <p>"I believe strongly in the value of work to achieve personal success and a meaningful life. Uplift exemplifies that ethos, and provides a pathway to meaningful employment to those looking to escape poverty.".</p>
+                </div>
+                <div></div>
+           <div class="imageblock">
+        <img src="{{siteUrl}}/images/Rectangle 45.png" alt="Impact" class="image ">
+    </div>     
+ 
+    </div>
+    </div>
+    <div>
+    
+    <div>
+            {%
+                include "components/_newsRectangleBox.twig" with {
+                    background: "#FF8201",
+                    titleColor: "#FFF",
+                    title: socialBox.socialRectangleBoxTitle,
+                    button1: socialBox.socialRectangleBoxButton01,
+                    button2: socialBox.socialRectangleBoxButton02
+                }
+            %}
+        </div>
+    <div>
+            {%
+                include "components/_newsSlider.twig"
+            %}
+        </div>
+</div>
+{% endblock %}

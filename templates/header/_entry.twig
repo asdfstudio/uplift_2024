@@ -1,0 +1,178 @@
+{% block stylesheets %}
+    <link rel="stylesheet" href="{{siteUrl}}style/header.css" type="text/css">
+    <link rel="stylesheet" href="{{siteUrl}}style/primaryButton.css" type="text/css">
+{% endblock %}
+
+{% set headerLogo = header.headerLogo.one() %}
+
+<header>
+    <div class="header-left" data-aos="fade-right" data-aos-once="true">
+        <div class="header-logo">
+            <a href="{{siteUrl}}">
+                {# <img src="{{siteUrl}}/assets/logo/Uplift-logo.svg" alt=""> #}
+                <img src="{{headerLogo.url}}" alt="Impact">
+            </a>
+        </div>
+        <nav class="nav-bar">
+            <div>
+                <ul>
+                    {% for navlink in header.headerNavlink.all() %}
+                        {% if navlink.headerSubNav.all %}
+                            <div class="dropdown">
+                                <button class="dropbtn" id="aboutButton">
+                                    {% set headerDestination = navlink.headerNavDestination.one() %}
+                                    <a href="#">  
+                                        {{navlink.headerNavName}}
+                                    </a>
+                                    <i class="fa fa-angle-down"></i>
+                                </button>
+                               <div class="dropdown-content">
+                                    {% for subLink in navlink.headerSubNav.all %}
+                                        {% set headerSubDestination = subLink.subNavDestination ? subLink.subNavDestination.one() : null %}
+                                        {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
+
+                                        {% if headerSubDestination and headerSubDestination.url %}
+                                            <a href="#" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% elseif headerSubDestinationUrl %}
+                                            <a href="#" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% else %}
+                                            <a href="#" class="PartnesSmoothScroll">
+                                                {{ subLink.subNavName }}
+                                            </a>
+                                        {% endif %}
+                                    {% endfor %}
+                                </div>
+                            </div>
+                        {% else %}
+                           <li>
+                                {% set headerDestination = navlink.headerNavDestination ? navlink.headerNavDestination.one() : null %}
+                                {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
+
+                                {% if headerDestination and headerDestination.url %}
+                                    <a href="#" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% elseif headerUrl %}
+                                    <a href="#" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% else %}
+                                    <a href="#" class="singleNav">
+                                        {{ navlink.headerNavName }}
+                                    </a>
+                                {% endif %}
+                            </li>
+
+                        {% endif %}    
+                    {% endfor %}
+                </ul>
+            </div>
+
+            <div class="login-signup">
+                <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                    {%
+                        include "components/_greenButton.twig" with {
+                            name: header.headerButton01
+                        }
+                    %}
+                </a>
+                <a class="boxButtonDonate donateModal" 
+                    style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        padding: 12px 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    ">
+                    {# {%
+                        include "components/_primaryButton.twig" with {
+                            name: header.headerButtons02,
+                            buttonWidth: ""
+                        }
+                    %} #}
+                    {{header.headerButtons02}}
+                </a>
+            </div>
+        </nav>
+    </div>
+    <div class="header-right" data-aos="fade-left" data-aos-once="true">
+         {# this will be hidden on larger screens #}
+        <a class="boxButtonDonate donateModal hideForLargeScreen"
+            style="
+                    padding-top: 10px;
+                    background: #FF8201;
+                    border-radius: 23px;
+                    color: #fff;
+                    cursor: pointer;
+                    text-align: center;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    margin: 5px 12px;
+                    padding: 0px 40px;
+                "
+            >
+            {{header.headerButtons02}}
+        </a>
+        <div class="login-signup">
+            {# removed this according to the new figma design #}
+            {# <a href="{{siteUrl}}about_us/hire" style="background: #fff">
+                {%
+                    include "components/_greenButton.twig" with {
+                        name: header.headerButton01
+                    }
+                %}
+            </a> #}
+            <a class="boxButtonDonate donateModal"
+                style="
+                        padding-top: 10px;
+                        background: #FF8201;
+                        border-radius: 23px;
+                        color: #fff;
+                        cursor: pointer;
+                        text-align: center;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        margin: 5px 12px;
+                        padding: 0px 40px;
+                    "
+                >
+                {# {%
+                    include "components/_primaryButton.twig" with {
+                        name: header.headerButtons02,
+                        buttonWidth: ""
+                    }
+                %} #}
+                {{header.headerButtons02}}
+            </a>
+        </div>
+        <div class="hamburger">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+</header>
+<script>
+    hamburger = document.querySelector(".hamburger");
+    nav = document.querySelector("nav");
+    hamburger.onclick = function() {
+        nav.classList.toggle("active");
+    }
+</script>

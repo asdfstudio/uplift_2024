@@ -1,0 +1,20 @@
+.titleBeltGreen {
+    width: 100%;
+    height: 166px;
+    background: #12502A;
+    padding: 20px;
+    border: 1px solid #12502A;
+}
+.titleBeltGreen a{
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 56px;
+    /* identical to box height, or 117% */
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    text-decoration: none;
+}
