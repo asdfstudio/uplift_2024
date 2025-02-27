@@ -35,6 +35,56 @@
   color: #fff;
   margin-top: -20px;
 }
+.flexstart{
+  width: 100%;
+}
+.flexstart p{
+  color: #FFF;
+text-align: left;
+font-family: Roboto;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+}
+.signflex{
+  margin-bottom: 70px;
+  width: 100%;
+  justify-content: space-between;
+
+}
+.leftmarginsign{
+  padding-left: 25px;
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 117.152%;
+}
+.imagesign{
+  
+  height: 81px;
+  object-fit: fill;
+}
+.signdiv{
+  width: 326px;
+}
+.bottommargin{
+  margin-bottom: 10px;
+}
+.signtext{
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 117.152%;
+}
+.signflexinside{
+  display: flex;
+  gap: 50px;
+}
 .Logoimpact {
   height: 170px;
   width: 170px;
@@ -154,7 +204,7 @@
     .boxTitle {
     color: #114f29;
     font-family: Roboto;
-    font-size: 28px;
+    font-size: 48px;
     font-style: normal;
     font-weight: 700;
     line-height: 40px; /* 142.857% */
@@ -183,8 +233,11 @@
   }
   .signflex{
     display: flex;
+    width: 100%;
+    justify-content: space-between;
 
   }
+
   .imageblock{
     display: block;
   }
