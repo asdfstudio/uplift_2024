@@ -9,12 +9,25 @@
     font-family: var( --font-family-roboto);
     font-style: normal;
     font-weight: 700;
-    font-size: 48px;
-    line-height: 56px;
+    font-size: 28px;
+    line-height: 36px;
     /* identical to box height, or 117% */
 
     letter-spacing: 2px;
     text-transform: uppercase;
     color: #FFFFFF;
     text-decoration: none;
+}
+@media screen and (min-width: 768px) {
+    .titleBeltGreen a{
+        font-size: 35px;
+        line-height: 56px;  
+    }
+}
+@media screen and (min-width: 1440px) {
+    .titleBeltGreen a{
+        font-size: 48px;  
+    }
+
+
 }

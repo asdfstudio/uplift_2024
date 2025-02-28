@@ -17,7 +17,7 @@
     background: #22AE49;
     /* position: absolute; */
     position: relative;
-    top: 24%;
+    top: 30%;
     left: 30%;
     padding-top: 12px;
     padding-left: 47px;
@@ -171,6 +171,10 @@
       box-sizing: border-box;
       height: 100%;
     }
+    .topContainer {
+      width: 420px;
+      
+  }
   
     .riseOverviewSectionInHomePage .boxPaddingRightWithCenteredText {
       max-width: 409px;
@@ -306,8 +310,20 @@
 }
 @media screen and (max-width: 900px) {
     .topContainer {
-        width: 350px;
+        width: 420px;
     }
+    .leftContainer {
+      width: 50%;
+      height: 650px;
+      /* position: relative; */
+      display: block;
+  }
+  .rightContainer {
+    width: 50%;
+    height: 650px;
+    background-position: cover;
+    /* position: relative; */
+}
 }
 @media screen and (max-width: 767px) {
     .box3MobileSwap{
@@ -317,6 +333,8 @@
         display: flex;
         flex-direction: column-reverse;
     }
+    
+  
 }
 
 @media screen and (max-width: 550px) {
@@ -326,6 +344,7 @@
     }
     .leftContainer {
         display: none;
+  
     }
     .leftContainer-mobile {
         display: block;

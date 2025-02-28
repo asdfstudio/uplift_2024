@@ -57,7 +57,7 @@
                 <div></div>
                 <div class="signflex">
                     <div class="signflexinside">
-                    <div>
+                    <div class="signaturebox">
                         <div class="signdiv">
                             <img src="{{siteUrl}}/images/Rectangle1.svg" alt="Impact" class="imagesign">
                         </div>
@@ -82,8 +82,8 @@
                     </div>
                     
                     
-                    <div>
-                        <img src="{{siteUrl}}/images/Rectangle.svg" alt="Impact" class="image">
+                    <div class="upliftlogo">
+                        <img src="{{siteUrl}}/images/Rectangle.svg" alt="Impact">
                     </div>
                 </div>
                 <div>
@@ -96,22 +96,54 @@
     </div>
     <div id="Our-PandE">
             {%
-                include "components/_titleBelt.twig" with {
+                include "components/_titleBeltDarkblue.twig" with {
                     title: "EMPOWERMENT THROUGH EMPLOYEEMENT",
                 }
             %}
     </div>
+    <div class="SingleRowimpactblue">
+                <div class="SingleBoximpactblue">
+                    
+                    
+                    <p class="SingleBoxTitleimpactblue">
+                        MISSION
+                    </p>
+                    <p class="SingleBoxDescimpactblue">
+                       We guide people on their path to self-sufficiency by providing employment and job readiness services.
+                    </p>
+                </div> 
+
+                <div class="SingleBoximpactblue">
+                    
+                    
+                    <p class="SingleBoxTitleimpactblue">
+                        VISION
+                    </p>
+                    <p class="SingleBoxDescimpactblue">
+                        A thriving Puget Sound community where everyone is stable, self-sufficient and has access to gainful employment.
+                    </p>
+                </div>  
+
+                 
+    </div>
+    
+
     <div class="imageblock">
         <img src="{{siteUrl}}/images/Rectangle 38.png" alt="Impact" class="image ">
     </div>
+    
+    <div class="bannerimpactdesc" style="background-color: #008CBE">
+                    
+                    <p>We guide people on their path to self-sufficiency by providing employment and job readiness services</p>
+                    
+    </div>
 
-    {# <div id="Our-PandE">
-            {%
-                include "components/_titleBelt.twig" with {
-                    info: "Work gives us dignity, purpose, and the power to change lives— not just our own, but entire communities.",
-                }
-            %}
-    </div> #}
+    <div class="bannerimpactdesc1" style="background-color: #00AAE7">
+                <div class="bannerimpactdesc1p">
+                <p>Work gives us dignity, purpose, and the power to change lives— not just our own, but entire communities.</p>
+                </div>
+    </div>
+    
 
     <div id="Our-PandE">
             {%
@@ -131,7 +163,7 @@
                     <p class="SingleBoxTitleimpact">
                         CERTIFICATION EARNED
                     </p>
-                    <p class="SingleBoxDescimpact">
+                    <p class="SingleBoxDescimpactn">
                        358
                     </p>
                 </div> 
@@ -144,7 +176,7 @@
                     <p class="SingleBoxTitleimpact">
                         CLASS ATTENDEES
                     </p>
-                    <p class="SingleBoxDescimpact">
+                    <p class="SingleBoxDescimpactn">
                         358
                     </p>
                 </div>  
@@ -162,7 +194,7 @@
                     <p class="SingleBoxTitleimpact">
                         HOURS OF COMPUTER ACCESS
                     </p>
-                    <p class="SingleBoxDescimpact">
+                    <p class="SingleBoxDescimpactn">
                         358
                     </p>
                 </div>    
@@ -175,14 +207,12 @@
                     <p class="SingleBoxTitleimpact">
                         LAPTOPS PROVIDED
                     </p>
-                    <p class="SingleBoxDescimpact">
+                    <p class="SingleBoxDescimpactn">
                        358
                     </p>
                 </div> 
-            </div>
-
-            
-    </div>
+     </div>
+    
     <div class="boxLayout riseIncentives">
 
             <div class="boxContainer">
@@ -236,7 +266,7 @@
 
     </div>
 
-    <div class="boxLayout impact">
+    <div class="boxLayout">
             <div class="boxContainer">
                 <img src="{{siteUrl}}/images/JHP-pic.png" alt="Impact" class="image">
             </div>
@@ -244,7 +274,7 @@
            {% if entry.riseApplicationStatus == 1 %}
                {%
                     include "components/_boxWithCenteredText.twig" with {
-                        background: "#007C3C",
+                        background: "#00AAE7",
                         titleColor: "#005E2C",
                         infoColor: "#000",
                         title: entry.riseInfoBox2Title,
@@ -264,7 +294,7 @@
             {% else %}
                 {%
                     include "components/_boxWithCenteredText.twig" with {
-                        background: "#007C3C",
+                        background: "#00AAE7",
                         titleColor: "#FFF",
                         infoColor: "#FFF",
                         title: "Our Impact",
@@ -287,9 +317,79 @@
            
           
     </div>
+        <div class="bannerpicpadding" style="background-color: #ffff">
+                <div class="commentright">
+                <div class="bannerpic">
+                
+                    <div class="logoinv">
+                    <img src="{{ siteUrl }}/images/Isolation_Modein.svg" alt="Impact" class="Logoin">
+                        <div class="commentout">
+                        <p>Uplift matters to me because it saved my life. They gave me a purpose and they renewed my hope. Having a job means everything to me because it gives me a sense of belonging. It gives me a sense of pride to do something to the best of my ability.</p>
+                        <p><b>Geronimo Ayala "Mo”</b> <i>Uplift Northwest Essential Worker</i></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="piecardinside">
+                <div class="piecard">
+                    
+                    <div class="imagenig"> <img src="{{ siteUrl }}/images/Group 98.png" alt="Impact" class="image"></div>
+                </div>
+                </div>
+               
+        
+                </div>
+        </div> 
+
+        <div class="bannerpic" style="background-color: #ffff">
+                <div class="flexbanner">
+                
+                
+                <img src="{{ siteUrl }}/images/Rectanglehelp.png" alt="Impact" class="imageportrait">
+                <div class="SingleColumnimpact">
+                 <div class="SingleBoximpactblue" style="background-color: #22AE49">
+                    
+                    
+                    <p class="SingleBoxTitleimpactblue">
+                        Uplift Northwest provides a free, low-barrier eye clinic in King County
+                    </p>
+                    
+                </div> 
+                <div class="SingleBoximpactblue1" style="background-color: #007D3E">
+                    
+                    
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer_1.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        CERTIFICATION EARNED
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       358
+                    </p>
+                </div>
+                <div class="SingleBoximpactblue1" style="background-color: #005E2C">
+                    
+                    
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Vector (3).svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        CERTIFICATION EARNED
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       358
+                    </p>
+                </div>
+                </div>
+        
+                </div>
+        </div>
     <div className>
         <div class="bannerimpact" style="background-color: #008CBE">
                 <div>
+                <h2>EMPLOYMENT SOCIAL ENTERPRISE</h2>
                 <p>An Employment Social Enterprise (ESE) is more than a business model—it’s a catalyst for change, designed to transform lives and revitalize communities. At Uplift Northwest, our ESE in Puget Sound serves as a bridge to opportunity for individuals facing barriers to traditional employment, while simultaneously generating significant economic and social value for the region.<br><br><b>Empowering Individuals</b><br>For job seekers, the ESE provides more than just a paycheck. It equips individuals with practical skills, work experience, and the confidence to re-enter or advance in the workforce. By offering access to training in industries like construction, hospitality, green jobs, and maritime operations, the ESE creates pathways to financial independence and long-term career growth. Participants leave with not only marketable skills but also a renewed sense of purpose and dignity, breaking cycles of poverty and dependence<br><br><b>Economic Ripple Effects</b><br>The impact of an ESE extends well beyond its direct participants. Every dollar generated by the enterprise contributes to the local economy, creating a ripple effect that benefits businesses, households, and public services. Through partnerships with local companies, civic groups, and industries, Uplift Northwest’s ESE strengthens supply chains and stimulates economic activity. Furthermore, as formerly underemployed or unemployed individuals secure stable incomes, their increased purchasing power drives consumer spending, supporting local businesses and fueling community growth.<br><br><b>Community Revitalization</b><br>By tackling systemic barriers to employment, the ESE plays a vital role in fostering equity and inclusion in Puget Sound. It addresses critical workforce gaps while promoting social cohesion, as people from diverse backgrounds work together toward shared goals. Projects such as graffiti and litter abatement not only provide jobs but also improve public spaces, contributing to safer, more vibrant communities.<br><br><b>A Sustainable Future</b><br>The ESE model exemplifies a sustainable approach to addressing social challenges. By reinvesting its earnings into training programs and community initiatives, Uplift Northwest ensures a lasting impact that multiplies over time. It shifts the narrative from charity to empowerment, creating a cycle of positive change that uplifts individuals and the community as a whole.</p>
                 </div>
                 <div></div>
@@ -299,12 +399,21 @@
     </div>
     <div class="bannerimpact" style="background-color: #005E2C">
                 <div>
-                <p>Job Placement and Stability: Hundreds of individuals gain employment each year, with many transitioning to permanent positions in high-demand industries.Economic Contributions:  The ESE generates significant revenue that supports the local economy through wages, business partnerships, and community improvement projects.Social Equity: By providing equitable opportunities, the ESE addresses disparities and creates a more inclusive workforce.Community Benefits: The community benefits greatly when individuals, particularly those experiencing poverty, are provided with opportunities to work. Employment fosters economic stability, reduces reliance on social services, and empowers individuals to contribute meaningfully to their communities. It creates a ripple effect, improving quality of life, fostering pride and self-reliance, and strengthening the overall fabric of the community..In Puget Sound, Uplift Northwest’s ESE stands as a powerful example of how social enterprise can drive meaningful change—not just for individuals, but for entire communities. Together, we’re creating a future where everyone has the opportunity to thrive.</p>
+                <h2>MEASURABLE IMPACT</h2>
+                <p><b>Job Placement and Stability</b>: Hundreds of individuals gain employment each year, with many transitioning to permanent positions in high-demand industries.<br><br><b>Economic Contributions</b>:  The ESE generates significant revenue that supports the local economy through wages, business partnerships, and community improvement projects.<br><br><b>Social Equity</b>: By providing equitable opportunities, the ESE addresses disparities and creates a more inclusive workforce.<br><br><b>Community Benefits</b>: The community benefits greatly when individuals, particularly those experiencing poverty, are provided with opportunities to work. Employment fosters economic stability, reduces reliance on social services, and empowers individuals to contribute meaningfully to their communities. It creates a ripple effect, improving quality of life, fostering pride and self-reliance, and strengthening the overall fabric of the community..<br><br>In Puget Sound, Uplift Northwest’s ESE stands as a powerful example of how social enterprise can drive meaningful change—not just for individuals, but for entire communities. Together, we’re creating a future where everyone has the opportunity to thrive.</p>
                 </div>
-                <div></div>
+
                 
  
     </div>
+    <div class="bannerimpact" style="background-color: #22AE49">
+                <div>
+                <img src="{{siteUrl}}/images/Group 102.svg" alt="Impact" class="image">
+                
+                </div>
+                <div>
+                </div>
+                </div>
 
     <div id="Our-PandE">
             {%
@@ -344,7 +453,7 @@
                         background: "#00AAE7",
                         titleColor: "#FFF",
                         infoColor: "#FFF",
-                        title: "Our Impact",
+                        title: '<img src="{{siteUrl}}/images/LandmarkLogo-Full-Dark 1.svg" alt="Impact" class="image">',
                         titleSmall: "null",
                         info: "Pedro Yamasaki, Senior Director of Operations at the Landmark Event Company, is no stranger to giving back to the community. His team has hosted coat drives and brunches for Uplift Northwest participants, demonstrating their commitment to social responsibility. But it was their decision to partner with Uplift Northwest for staffing needs that truly deepened their impact on the lives of individuals facing poverty and unemployment.One story that stands out for Pedro is that of Dennis, who joined Landmark’s dishwashing team through Uplift Northwest. “Dennis quickly caught our attention with his exceptional work ethic, attention to detail, and reliability,” Pedro shared. “He’s the kind of worker every company dreams of. We have plans to transition Dennis into a more permanent role as a prep and event chef. He’s proof of what’s possible when someone is given the chance to shine.”
 For Landmark Event Company, the partnership with Uplift Northwest isn’t just about meeting staffing needs— it’s about aligning with their values. “We truly believe in their mission to empower individuals and address important community issues,” Pedro explained. “They provide reliable workers who are eager to help, and that’s exactly what we need in the fast-paced events industry. Second chances are powerful, and we’re proud to be part of that journey.”",
@@ -367,6 +476,7 @@ For Landmark Event Company, the partnership with Uplift Northwest isn’t just a
     <div className>
         <div class="bannerimpact" style="background-color: #026F96">
                 <div>
+                <img src="{{siteUrl}}/images/The Edgewater 1.svg" alt="Impact" class="logoimpact">
                 <p>As we reflect on 2024, our hearts are filled with immense appreciation. Last year was a testament to the power of unity, and compassion, and demonstrates the remarkable outcomes that hard work, determination, and self-sufficiency can achieve. In a climate often marked by division, Uplift Northwest, formerly known as the Millionair Charity Club, has witnessed the incredible strength of communities coming together to lift one another. From launching innovative programs to expanding our impact, 2024 was a year of growth and transformation. Last November, we proudly introduced the RISE program—Roadmap to Independence and Sustained Employment—a four-week cohort model curriculum designed to empower individuals facing poverty and homelessness. The RISE program embodies our commitment to providing critical workplace navigation skills integrated with supportive services, including case management and basic needs assistance. It reflects our dedication to helping individuals develop the practical skills and self-reliance needed to achieve lasting employment and independence. Team Uplift Northwest has impacted lives across the region, engaging in vital efforts such as graffiti and litter abatement, workforce training, and direct job placements. We are especially proud of the partnerships we’ve forged with local businesses, civic groups, and community leaders. With the support of strong partners like you, together we are empowering individuals to overcome barriers and embrace the opportunities that come with employment and self-sufficiency. During 2024, we also celebrated the success of our Empowerment Luncheon at historic SoDo Park, a venue that highlights our commitment to honoring tradition while innovating for the future. The 3rd Annual Empowerment Luncheon brought together hundreds of supporters who share our belief in the value of training, education, income generation, and the potential of every individual to discover their own career path. Through the generosity of our community, Uplift Northwest raised critical funds to sustain and expand our programs. At Uplift Northwest, we believe in amplifying the voices of those we serve. Their stories inspire us daily, reminding us why our work is imperative. This year, we featured these voices through compelling narratives, videos, and community events. These stories underscore the collective power of hope, perseverance, and community. Looking ahead, we remain committed to ensuring that every voice matters. We will provide opportunities for underserved populations to thrive, challenge the status quo, disrupt the cycle of poverty, and foster a culture of perseverance and self-reliance, creating opportunities for individuals to achieve independence and success. With your continued support, we are confident that the coming year will bring even greater impact. On behalf of Team Uplift Northwest, thank you for standing with us. Your partnership is invaluable, and together, we are creating a brighter, more equitable Puget Sound region for the next generation.</p>
                 </div>
                 <div></div>
@@ -383,21 +493,183 @@ For Landmark Event Company, the partnership with Uplift Northwest isn’t just a
                 }
             %}
     </div>
+    <div class="SingleRowimpactblue">
+                <img src="{{siteUrl}}/images/Rectangle 26.png" alt="Impact" class="imageportrait ">
+
+                <div class="SingleBoximpactlightgreen1">
+                    
+                    <p class="SingleBoxDescimpactblue">
+                        A thriving Puget Sound community where everyone is stable, self-sufficient and has access to gainful employment.
+                    </p>
+                </div>  
+
+                 
+    </div>
+    <div class="bannerimpact" style="background-color: #005E2C">
+                <div>
+                <h2>Total Revenue $10.5 Million</h2>
+                <div>
+                    <div></div>
+                    <div></div>
+                </div>
+                </div>
+
+                
+ 
+    </div>
+    <div class="pieflex1">
+            <div class="piecardinsidegreen">
+                <div class="piecard">
+                    <h2>SOURCES OF CONTRIBUTED FUNDING</h2>
+                    <div> <img src="{{siteUrl}}/images/pie.svg" alt="Impact" class="image "></div>
+                </div>
+            </div>
+            <div class="pieleft"  style="background-color: #008CBE1A">
+            <div class="SingleBoximpactorange" style="background-color: #FF8100">
+                    
+                    <p class="SingleBoxDescimpactorange">
+                       $242K<br>Raised
+
+                    </p>
+                </div>
+            <div class="meetimg">
+                <img src="{{siteUrl}}/images/Rectangle 260.png" alt="Impact" class="image ">
+            </div>
+            </div>
+            
+            </div>
+    </div>
+    <div id="Our-PandE">
+            {%
+                include "components/_titleBeltDarkblue.twig" with {
+                    title: "2024 PERFORMANCE",
+                }
+            %}
+    </div>
+    <div class="pieflex">
+            <div class="pieright"  style="background-color: #008CBE1A">
+            <div class="revenuecolumn">
+                <div class="flexgapbetween">
+                    <div class="revenueFlex">
+                    <div class="revenue">
+                        <p><b>Revenue/Support</b></p>
+                        <p>Earned Revenues*</p>
+                        <p>Contributions</p>
+                        <p>Other</p>
+                    </div>
+                    <div class="revenue2">
+                        <p>$7,258,287</p>
+                        <p>$2,952,319</p>
+                        <p>$298,097</p>
+                    </div>
+                </div>
+                <div class="revenueFlex1">
+                    <div class="revenue1">
+                        <p>Individuals</p>
+                        <p>Corporations</p>
+                        <p>Foundations</p>
+                        <p>Government</p>
+                        <p>Program grants</p>
+                        <p>Luncheon</p>
+                        <p><b>Total</b></p>
+                    </div>
+                    <div class="revenue">
+                        <p>$1,525,016</p>
+                        <p>$80,360</p>
+                        <p>$270,836</p>
+                        <p>$820,373</p>
+                        <p>$12,750</p>
+                        <p>$242,038</p>
+                        <p><b>$2,951,319</b></p>
+                    </div>
+                </div>
+                </div>
+                
+                <div class="revenueFlexbtn">
+                    <div class="revenueFlexbtn1">EXPENSES $10,080,539</div>
+                    <div class="revenueFlexbtn2">Net Income $427,164</div>
+                </div>
+                
+            </div>
+            </div>
+            <div class="piecardinside">
+                <div class="piecard">
+                    <h2>EXPENSES BY CATAGORY</h2>
+                    <div> <img src="{{siteUrl}}/images/pie2.svg" alt="Impact" class="image "></div>
+                </div>
+            </div>
+    </div>
 
     <div className>
         <div class="bannerimpact" style="background-color: #026F96">
                 <div>
-                <p>"I believe strongly in the value of work to achieve personal success and a meaningful life. Uplift exemplifies that ethos, and provides a pathway to meaningful employment to those looking to escape poverty.".</p>
+                    <p>"I believe strongly in the value of work to achieve personal success and a meaningful life. Uplift exemplifies that ethos, and provides a pathway to meaningful employment to those looking to escape poverty.".</p>
                 </div>
                 <div></div>
-           <div class="imageblock">
-        <img src="{{siteUrl}}/images/Rectangle 45.png" alt="Impact" class="image ">
-    </div>     
+            <div class="imageblock">
+                <img src="{{siteUrl}}/images/Rectangle 45.png" alt="Impact" class="image ">
+            </div>     
  
+        </div>
     </div>
+
+    <div className>
+        <div class="bannerimpact" style="background-color: #008CBE">
+                <div class="portfolioCard">
+
+                <div class="card1">
+                    <img src="{{siteUrl}}/images/card1.png" alt="Impact">
+                    <p><i>Legacy Donor Brunch, Board Member Jose Flores</i></p>
+                </div>
+                <div class="card2">
+                    <img src="{{siteUrl}}/images/card2.png" alt="Impact">
+                    <p><i>Annual Empowerment Luncheon</i></p>
+                </div>
+
+                </div>
+                <div class="portfolioCard">
+
+                <div class="card3">
+                    <img src="{{siteUrl}}/images/card3.png" alt="Impact" class="card3h" >
+                    <p><i>Uplift Northwest Board of Trustees and Senior Staff Annual Retreat</i></p>
+                </div>
+                <div class="card4">
+                    <img src="{{siteUrl}}/images/card4.png" alt="Impact">
+                    <p><i>CEO Gina Hall and Mayor Harrell</i></p>
+                </div>
+                
+                </div>
+                <div class="portfolioCard">
+
+                <div class="card5">
+                    <img src="{{siteUrl}}/images/card5.png" alt="Impact">
+                    <p><i>Keynote Speaker, Donald Whitehead</i></p>
+                </div>
+                <div class="card6">
+                    <img src="{{siteUrl}}/images/card6.png" alt="Impact" class="card6h">
+                    <p><i>Volunteers at Holiday Community Meal Event</i></p>
+                </div>
+                </div>
+                <div></div>
+                 
+ 
+        </div>
     </div>
-    <div>
+    <div className>
+        <div class="landscapesection" style="background-image: url('{{ siteUrl }}/images/Group 11 Copy 4.png');">
+                <div class="landscapesectioninner">
+                <h2>Estate planning</h2>
+                    <p>Consider leaving a legacy of hope and opportunity by including Uplift Northwest in your estate planning. Your generosity can help break the cycle of poverty and create a brighter future for generations to come. Together, we can uplift lives and build stronger communities. For all questions regarding estate planning needs, please contact Shama Shams, CFRE - Chief Impact Officer shamas@upliftnw.org</p>
+                </div>
+                
+                
+ 
+        </div>
+    </div>
     
+    <div class="bannerimpact" style="background-color: #F7FFD7">
+        <img src="{{siteUrl}}/images/Isolation_Mode.png" alt="Impact" class="image ">
+    </div>
     <div>
             {%
                 include "components/_newsRectangleBox.twig" with {
