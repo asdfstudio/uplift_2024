@@ -823,8 +823,7 @@ line-height: 26px;/* 144.444% */
   background: #22AE49;
 }
 .homeSLider {
-  display: flex
-;
+  display: flex;
   flex-direction: column-reverse;
 }
 .bannerimpact h2 {
@@ -939,6 +938,10 @@ line-height: 26px;
   margin: 0; 
   font-size: 58px;
   
+  }
+  .homeSLider {
+    display: flex;
+    flex-direction: row;
   }
   .SingleBoxDescimpactng {
     margin: 0; 
