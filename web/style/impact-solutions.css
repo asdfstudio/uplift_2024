@@ -19,6 +19,7 @@
 .SingleColumnimpact {
   display: flex;
   flex-direction: column;
+  max-height: 1030px;
 }
 .SingleRowimpactblue {
   display: flex;
@@ -27,7 +28,8 @@
 .SingleBoximpactblue {
   padding-left: 20px;
   padding-right: 60px;
-  padding-bottom: 30px;
+  padding-bottom: 20px;
+  padding-top: 20px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -41,6 +43,9 @@
   line-height: 36px;
   letter-spacing: 2px;
   text-transform: uppercase;
+}
+.SingleBoxTitleimpactblue p{
+  margin: 0;
 }
 .SingleBoxTitleimpact {
   text-align: center;
@@ -64,6 +69,7 @@
     line-height: 56px;
     letter-spacing: 2px;
     text-transform: uppercase;
+    margin: 0;
 }
 .SingleBoxTitleimpact {
   font-size: 28px;

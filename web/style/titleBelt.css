@@ -1,9 +1,9 @@
 .titleBelt {
     width: 100%;
     height: 166px;
-    background: #008CBE;
+    background: #026F96;
     padding: 20px;
-    border: 1px solid #008CBE;
+    border: 1px solid #026F96;
 }
 .titleBelt a{
     font-family: var( --font-family-roboto);

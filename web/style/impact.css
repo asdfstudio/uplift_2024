@@ -31,6 +31,17 @@
   line-height: 26px; 
     
 }
+.bannerimpactpic p {
+    
+  width: auto;
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; 
+    
+}
 .SingleBoximpact {
   padding: 30px;
   display: flex;
@@ -85,10 +96,11 @@
   flex-direction: column;
 }
 .piecard{
+  gap: 35px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 50px;
+  padding: 40px;
 }
 .piecard2{
   display: flex;
@@ -103,12 +115,14 @@
 }
 .piecard h2{
   text-align: center;
+  padding: 5px 10px;
   font-size: 12px;
   color: #FFF;
   font-family: Roboto;
   font-style: normal;
   font-weight: 700;
   line-height: normal;
+  margin: 0;
   background-color: #104E28;
 }
 .piecard1 h2{
@@ -119,9 +133,11 @@
   font-style: normal;
   font-weight: 700;
   line-height: normal;
+  padding: 5px 10px;
   background-color: #0A4456;
 }
 .piecardinside{
+  
   width: 100%;
  
 }
@@ -196,10 +212,10 @@ line-height: 26px;
   display: flex;
   padding-left: 20px; 
   flex-direction: column;
-  width: 100%;
+  
 }
 .leftwall{
-  width: 100%;
+  
   padding-left: 30px;
   padding-top: 30px;
   padding-right: 30px;
@@ -221,7 +237,7 @@ line-height: 26px;
 .wallcolumn img{
   display: flex;
   align-self: flex-end;
-  margin-top: -140px;
+  margin-top: -110px;
   
 }
 .searchr{
@@ -238,6 +254,32 @@ line-height: 26px;
   padding-left: 20px;
   padding-right: 20px;
   padding-top: 42px;
+  padding-bottom: 20px;
+  width: auto;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+.bannerimpactpic {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 40px;
+  padding-bottom: 20px;
+  width: auto;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+.bannerimpactport {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 40px;
   padding-bottom: 20px;
   width: auto;
 height: 100%;
@@ -271,7 +313,12 @@ align-items: center;
 
 }
 .imagesign{
-  
+  width: 171px;
+  height: 81px;
+  object-fit: fill;
+}
+.imagesignw{
+  width: 150px;
   height: 81px;
   object-fit: fill;
 }
@@ -326,6 +373,12 @@ align-items: center;
   object-fit: fill;
   margin-bottom: -5px;
 }
+.imagecar{
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  margin-bottom: 0px;
+}
 .bannerimpactdesc {
   width: auto;
 height: 100%;
@@ -377,6 +430,11 @@ gap: 30px;
   width: 170px;
   
 }
+.Logoimpact2 {
+  
+  width: 141px;
+  
+}
 .imagenig{
   width: 100%;
 }
@@ -407,6 +465,45 @@ line-height: 36px;
   font-weight: 500;
   line-height: normal;
   color: #FFF;
+  text-transform: uppercase;
+  margin-top: 0px !important;
+  
+}
+.SingleBoxTitleimpactn3 {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 15px;
+  color: #FFF;
+  text-transform: uppercase;
+  margin-top: 0px !important;
+  
+}
+.SingleBoxTitleimpactn3g {
+  text-align: center;
+  font-family: Roboto;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 15px;
+  color: #315733;
+  text-transform: uppercase;
+  margin-top: 0px !important;
+  
+}
+.SingleBoxTitleimpactnew {
+  text-align: left;
+  font-family: Roboto;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  color: #FFF;
+  margin-bottom: 0;
   text-transform: uppercase;
   margin-top: 0px !important;
   
@@ -531,6 +628,7 @@ line-height: 26px;
 .LogoContainerimpact{
   margin-bottom: 14px;
 }
+
 .SingleBoxDescimpactn {
   color: #FFF;
 text-align: center;
@@ -540,6 +638,18 @@ font-style: normal;
 font-weight: 700;
 line-height: normal;
   padding: 0;
+  margin: 0;
+}
+.SingleBoxDescimpactng {
+  color: #315733;
+text-align: center;
+font-family: Roboto;
+font-size: 48px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+  padding: 0;
+  margin: 0;
 }
 
 .SingleBoxDescimpactgrid {
@@ -570,57 +680,93 @@ line-height: normal;
   max-width: 671px;
 
 }
-.card1 p {
+.card1 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
-.card2 p {
+.card1 {
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+.card2 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  }
+  .card3 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    }
+    .card4 {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      }
+      .card5 {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        }
+        .card6 {
+          display: flex;
+          flex-direction: column;
+          gap: 10px;
+          }
+.card2 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
-.card3 p {
+.card3 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
-.card4 p {
+.card4 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
-.card5 p {
+.card5 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
-.card6 p {
+.card6 i {
   color: #FFF;
 
 font-family: Roboto;
 font-size: 12px;
 
+margin-bottom: 10px;
 font-weight: 400;
 line-height: normal;
 }
@@ -659,6 +805,28 @@ line-height: 26px;/* 144.444% */
   text-transform: uppercase;
   margin-bottom: 15px !important;
 }
+.leftContainer-mobile {
+  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.topContainer-mobile {
+  margin-top: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  width: 80%;
+  height: auto;
+  background: #22AE49;
+}
+.homeSLider {
+  display: flex
+;
+  flex-direction: column-reverse;
+}
 .bannerimpact h2 {
     
   color: #FFF;
@@ -682,6 +850,7 @@ line-height: 26px;/* 144.444% */
 }
 .logoinv{
   display: flex;
+  gap: 17px;
 
 }
 .landscapesectioninner p{
@@ -696,6 +865,26 @@ line-height: 26px; /* 144.444% */
 .grid-container {
   display: grid;
   grid-template-columns: repeat(1, 1fr);
+}
+.revinc{
+  color: #0A4456;
+
+text-align: center;
+font-family: Roboto;
+font-size: 16px;
+
+font-weight: 400;
+line-height: normal;
+}
+.impactpara p{
+  color: #FFF;
+
+font-family: Roboto;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px; 
+  margin-bottom: 40px;
 }
 
 .SingleBoximpactlightgreen {
@@ -751,6 +940,11 @@ line-height: 26px; /* 144.444% */
   font-size: 58px;
   
   }
+  .SingleBoxDescimpactng {
+    margin: 0; 
+    font-size: 58px;
+    
+    }
   .grid-container {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -807,6 +1001,7 @@ text-transform: uppercase;
     text-transform: uppercase;
   
   }
+  
   .revenueFlexbtn2{
     padding: 16px 62px;
     background-color: #0A4456;
@@ -825,10 +1020,12 @@ text-transform: uppercase;
     width: 638;
   }
   .piecard h2{
+    padding: 5px 10px;
     text-align: center;
     font-size: 28px;
   }
   .piecard1 h2{
+    padding: 5px 10px;
     text-align: center;
     font-size: 22px;
   }
@@ -851,6 +1048,17 @@ text-transform: uppercase;
     width: 70%;
     padding: 30px 27px;
   }
+  .revinc
+  {color: #0A4456;
+
+text-align: center;
+font-family: Roboto;
+font-size: 26px;
+font-style: italic;
+font-weight: 400;
+line-height: normal;
+}
+
   .searchall h2{
     color: #FFF;
     font-family: Roboto;
@@ -878,6 +1086,16 @@ text-transform: uppercase;
     font-weight: 400;
     line-height: 38px;
     margin: 0 !important;
+  }
+  .impactpara p{
+    color: #FFF;
+  
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; 
+    
   }
   .landscapesection{
     padding: 60px;
@@ -948,6 +1166,11 @@ line-height: normal;
   }
   .imagenig{
     width: 622px;
+  }
+  .logoinv{
+    display: flex;
+    gap: 37px;
+  
   }
   .flexstart p{
     color: #FFF;
@@ -1042,6 +1265,8 @@ line-height: normal;
   }
   .imageportrait{
     width: 50%;
+    max-height: 1030px;
+    object-fit: cover;
   }
   .portfolioCard{
     display: flex;
@@ -1075,7 +1300,11 @@ line-height: normal;
   .flexbanner{
     display: flex;
     flex-direction: row;
+    max-height: 1030px;
   }
+  .leftContainer-mobile {
+    display: none;
+}
   
   .piecard{
     
@@ -1153,6 +1382,25 @@ line-height: normal;
     padding-top: 52px;
     padding-bottom: 70px;
   }
+  .bannerimpactpic{
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-top: 52px;
+    padding-bottom: 66px;
+  }
+  .bannerimpactport {
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-top: 46px;
+    padding-bottom: 60px;
+    width: auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  }
   .card1 p {
   font-size: 18px;
   }
@@ -1172,11 +1420,11 @@ line-height: normal;
             font-size: 18px;
             }
   .card3h{
-    height: 385px;
+    height: 383px;
 
   }
   .card6h{
-    height: 367px;
+    height: 364px;
 
   }
 }
@@ -1189,7 +1437,27 @@ line-height: normal;
       max-width: 580px;
     }
     .landscapesection{
-      padding: 120px;
+      padding: 60px;
+    }
+    .wallcolumn img{
+      display: flex;
+      align-self: flex-end;
+      margin-top: -140px;
+      
+    }
+    .imagesign{
+      width: 326px;
+      height: 81px;
+      object-fit: fill;
+    }
+    .imagesign2{
+      width: 226px;
+      height: 81px;
+      object-fit: fill;
+    }
+    .impactpara p{
+      
+      margin-bottom: 56px;
     }
     .bannerrevenue {
       padding-left: 75px;
@@ -1299,6 +1567,7 @@ text-transform: uppercase;
     .pieflex1 {
       display: flex;
       flex-direction: row;
+      max-height: 523px;
     }
       
     .wallcolumn h2{
@@ -1323,6 +1592,12 @@ text-transform: uppercase;
       font-size: 68px;
       
       }
+    
+      .SingleBoxDescimpactng {
+   
+        font-size: 68px;
+        
+        }
     .SingleBoxDescimpact {
       text-align: center;
       font-family: Roboto;
