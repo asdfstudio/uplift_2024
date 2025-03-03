@@ -415,6 +415,109 @@
                 </div>
                 </div>
 
+    <div>
+        <div class="flex-wall">
+            <div class="wallcolumn" style="background-color: #EDFAE2" >
+                <h2>2024 employment <br> SNAPSHOT</h2>
+                <img src="{{ siteUrl }}/images/Rectanglewall.svg" alt="Impact" class="Logoimpactwall">
+
+            </div>
+            <div class="leftwall" style="background-color: #104E28"><div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer_1n.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        PERMANENT AND LONG-TERM EMPLOYEEMENT
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       20%
+                    </p></div>
+        </div>
+        <div class="grid-container">
+            <div class="grid-item" style="background-color: #23AF49">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-1.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        TOTAL SHIFTS FILLED
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       17,721
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #7DC342">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-2.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        HOURS WORKED
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       140K
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #B5EB8B">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-3.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        WAGES PAID
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       $3.5M
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #104E28">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-4.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        TOTAL WORKERS
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       841
+                    </p>
+            </div>
+            <div class="grid-item" style="background-color: #23AF49">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-5.svg" alt="Impact" class="Logoimpact">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        EMPLOYER PARTNERS
+                    </p>
+                    <p class="SingleBoxDescimpactn">
+                       130
+                    </p>
+            </div>
+
+            <div class="grid-item" style="background-color: #017D3D">
+                    <div class="LogoContainerimpact">
+                        <img src="{{ siteUrl }}/images/Layer-6.svg" alt="Impact" class="Logoimpact1">
+                    </div>
+                    
+                    <p class="SingleBoxTitleimpactn">
+                        LITTER ABATEMENT PROJECT
+                    </p>
+                    <p class="SingleBoxDescimpactgrid">
+                       170,905 LBS <br> COLLECTED
+                    </p>
+                    
+            </div>
+
+            
+        </div>
+
+
+    </div>
+
     <div id="Our-PandE">
             {%
                 include "components/_titleBelt.twig" with {
@@ -422,62 +525,32 @@
                 }
             %}
     </div>
-    <div class="boxLayout impact">
-            <div class="boxContainer2">
-                <img src="{{siteUrl}}/images/Rectangle.png" alt="Impact" class="image">
+    
+    <div class="landflex">
+        <div class="piecardinside">
+                   
+                    <div> <img src="{{siteUrl}}/images/Rectangle.png" alt="Impact" class="image "></div>
             </div>
-
-            {% if entry.riseApplicationStatus == 1 %}
-                {%
-                    include "components/_boxWithCenteredText.twig" with {
-                        background: "#00AAE7",
-                        titleColor: "#005E2C",
-                        infoColor: "#000",
-                        title: entry.riseInfoBox1Title,
-                        titleSmall: "null",
-                        info: entry.riseInfoBox1Description,
-                        button: "APPLY",
-                        position: "right",
-                        herf: "https://www.tfaforms.com/5151579",
-                        hash: "",
-                        makeGift: "",
-                        target: "_blank",
-                        casing: "",
-                        buttonWidth : ""
-                    }
-                %}
-                        
-            {% else %}
-                {%
-                    include "components/_boxWithCenteredText.twig" with {
-                        background: "#00AAE7",
-                        titleColor: "#FFF",
-                        infoColor: "#FFF",
-                        title: '<img src="{{siteUrl}}/images/LandmarkLogo-Full-Dark 1.svg" alt="Impact" class="image">',
-                        titleSmall: "null",
-                        info: "Pedro Yamasaki, Senior Director of Operations at the Landmark Event Company, is no stranger to giving back to the community. His team has hosted coat drives and brunches for Uplift Northwest participants, demonstrating their commitment to social responsibility. But it was their decision to partner with Uplift Northwest for staffing needs that truly deepened their impact on the lives of individuals facing poverty and unemployment.One story that stands out for Pedro is that of Dennis, who joined Landmark’s dishwashing team through Uplift Northwest. “Dennis quickly caught our attention with his exceptional work ethic, attention to detail, and reliability,” Pedro shared. “He’s the kind of worker every company dreams of. We have plans to transition Dennis into a more permanent role as a prep and event chef. He’s proof of what’s possible when someone is given the chance to shine.”
-For Landmark Event Company, the partnership with Uplift Northwest isn’t just about meeting staffing needs— it’s about aligning with their values. “We truly believe in their mission to empower individuals and address important community issues,” Pedro explained. “They provide reliable workers who are eager to help, and that’s exactly what we need in the fast-paced events industry. Second chances are powerful, and we’re proud to be part of that journey.”",
-                        button: entry.risePageButtonText,
-                        position: "right",
-                        herf: "#",
-                        hash: "",
-                        makeGift: "",
-                        target: "_blank",
-                        casing: "",
-                        buttonWidth : ""
-                    }
-                %}
-            {% endif %}
-
+            <div class="pieright"  style="background-color: #008CBE">
+            <div class="landmarkcolumn">
+            <img src="{{siteUrl}}/images/LandmarkLogo-Full-Dark 1.svg" alt="Impact" class="logoimpact">
+            <p>Pedro Yamasaki, Senior Director of Operations at the Landmark Event Company, is no stranger to giving back to the community. His team has hosted coat drives and brunches for Uplift Northwest participants, demonstrating their commitment to social responsibility. But it was their decision to partner with Uplift Northwest for staffing needs that truly deepened their impact on the lives of individuals facing poverty and unemployment.One story that stands out for Pedro is that of Dennis, who joined Landmark’s dishwashing team through Uplift Northwest. “Dennis quickly caught our attention with his exceptional work ethic, attention to detail, and reliability,” Pedro shared. “He’s the kind of worker every company dreams of. We have plans to transition Dennis into a more permanent role as a prep and event chef. He’s proof of what’s possible when someone is given the chance to shine.”
+For Landmark Event Company, the partnership with Uplift Northwest isn’t just about meeting staffing needs— it’s about aligning with their values. “We truly believe in their mission to empower individuals and address important community issues,” Pedro explained. “They provide reliable workers who are eager to help, and that’s exactly what we need in the fast-paced events industry. Second chances are powerful, and we’re proud to be part of that journey.”</p>  
+                
+                
+                
+            </div>
+            </div>
             
-           
-          
+        </div>
     </div>
     <div className>
         <div class="bannerimpact" style="background-color: #026F96">
                 <div>
                 <img src="{{siteUrl}}/images/The Edgewater 1.svg" alt="Impact" class="logoimpact">
-                <p>As we reflect on 2024, our hearts are filled with immense appreciation. Last year was a testament to the power of unity, and compassion, and demonstrates the remarkable outcomes that hard work, determination, and self-sufficiency can achieve. In a climate often marked by division, Uplift Northwest, formerly known as the Millionair Charity Club, has witnessed the incredible strength of communities coming together to lift one another. From launching innovative programs to expanding our impact, 2024 was a year of growth and transformation. Last November, we proudly introduced the RISE program—Roadmap to Independence and Sustained Employment—a four-week cohort model curriculum designed to empower individuals facing poverty and homelessness. The RISE program embodies our commitment to providing critical workplace navigation skills integrated with supportive services, including case management and basic needs assistance. It reflects our dedication to helping individuals develop the practical skills and self-reliance needed to achieve lasting employment and independence. Team Uplift Northwest has impacted lives across the region, engaging in vital efforts such as graffiti and litter abatement, workforce training, and direct job placements. We are especially proud of the partnerships we’ve forged with local businesses, civic groups, and community leaders. With the support of strong partners like you, together we are empowering individuals to overcome barriers and embrace the opportunities that come with employment and self-sufficiency. During 2024, we also celebrated the success of our Empowerment Luncheon at historic SoDo Park, a venue that highlights our commitment to honoring tradition while innovating for the future. The 3rd Annual Empowerment Luncheon brought together hundreds of supporters who share our belief in the value of training, education, income generation, and the potential of every individual to discover their own career path. Through the generosity of our community, Uplift Northwest raised critical funds to sustain and expand our programs. At Uplift Northwest, we believe in amplifying the voices of those we serve. Their stories inspire us daily, reminding us why our work is imperative. This year, we featured these voices through compelling narratives, videos, and community events. These stories underscore the collective power of hope, perseverance, and community. Looking ahead, we remain committed to ensuring that every voice matters. We will provide opportunities for underserved populations to thrive, challenge the status quo, disrupt the cycle of poverty, and foster a culture of perseverance and self-reliance, creating opportunities for individuals to achieve independence and success. With your continued support, we are confident that the coming year will bring even greater impact. On behalf of Team Uplift Northwest, thank you for standing with us. Your partnership is invaluable, and together, we are creating a brighter, more equitable Puget Sound region for the next generation.</p>
+                <p>Jean Casper, the Director of Human Resources at the Edgewater Hotel, radiates pride as she recounts the incredible impact Uplift Northwest participants have made within her organization. “We’ve had the pleasure of working with some truly exceptional individuals through Uplift Northwest,” she shares. Two names, in particular, stand out: Mathew Baldinger and Daimond Davis. Their stories not only highlight personal achievements but also embody the very essence of the hotel’s core values. <br><br>
+                Mathew Baldinger joined the Edgewater Hotel in a temporary role with the banquet setup team. He quickly became the embodiment of one of the hotel’s core values: “happy-to-help.” Jean smiles as she describes his dedication. “Mathew ensures that every event space is perfectly set up to meet, and often exceed, client expectations. He’s always willing to make adjustments on the fly to meet a client’s requests,” she explains. When the team was short-staffed for a few events, Mathew didn’t hesitate to step into a serving role—a task outside his usual responsibilities. “While it wasn’t his favorite thing to do, you’d never have known,” Jean recalls. “He was excellent, and his professionalism shone through. No one would have guessed he hadn’t been doing that every day.”<br><br>Daimond Davis’s story is equally inspiring. He joined the Edgewater team as a groundskeeper and immediately demonstrated another core value: “seeing ways to make things better.” Daimond’s attention to detail and proactive nature made an immediate impact. “He noticed opportunities to improve our garbage and recycling area,” Jean explains. “Team members weren’t always using the right containers, and debris was often left behind. Daimond took the initiative to provide training, and because he genuinely cares, the team started wanting to do a better job for him.” His dedication didn’t stop there.<br><br>Daimond volunteered to work overnight to cover for a colleague on vacation, earning the respect and admiration of his peers. In October, Daimond was recognized as the Edgewater’s “Rockstar of the Month,” the organization’s most coveted team member award, based on votes from both management and coworkers. “He’s made such a difference in a short time,” Jean says with pride.<br>
+The impact of Uplift Northwest extends beyond individual success stories. “Uplift provides a way forward,” Jean says. “They address basic needs while building self-esteem and confidence, which allows individuals to grow and prosper.” By partnering with Uplift, the Edgewater Hotel has strengthened its ties to the community. “This partnership has allowed us to give back to the community that supports us every day,” she adds.</p>
                 </div>
                 <div></div>
            <div class="imageblock">
@@ -505,12 +578,12 @@ For Landmark Event Company, the partnership with Uplift Northwest isn’t just a
 
                  
     </div>
-    <div class="bannerimpact" style="background-color: #005E2C">
-                <div>
+    <div class="bannerrevenue" style="background-color: #005E2C">
+                <div class="searchall">
                 <h2>Total Revenue $10.5 Million</h2>
-                <div>
-                    <div></div>
-                    <div></div>
+                <div class="search">
+                    <div class="searchl" style="background-color:#7DC243">Earned $7.2M</div>
+                    <div class="searchr" style="background-color:#22AF48">Contributed $2.9M</div>
                 </div>
                 </div>
 
@@ -593,7 +666,7 @@ For Landmark Event Company, the partnership with Uplift Northwest isn’t just a
             </div>
             </div>
             <div class="piecardinside">
-                <div class="piecard">
+                <div class="piecard1">
                     <h2>EXPENSES BY CATAGORY</h2>
                     <div> <img src="{{siteUrl}}/images/pie2.svg" alt="Impact" class="image "></div>
                 </div>
@@ -667,8 +740,8 @@ For Landmark Event Company, the partnership with Uplift Northwest isn’t just a
         </div>
     </div>
     
-    <div class="bannerimpact" style="background-color: #F7FFD7">
-        <img src="{{siteUrl}}/images/Isolation_Mode.png" alt="Impact" class="image ">
+    <div class="bannercar" style="background-color: #F7FFD7">
+        <img src="{{siteUrl}}/images/Frame 1437254201.png" alt="Impact" class="image ">
     </div>
     <div>
             {%

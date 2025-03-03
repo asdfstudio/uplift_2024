@@ -76,6 +76,10 @@
   display: flex;
   flex-direction: column-reverse;
 }
+.landflex{
+  display: flex;
+  flex-direction: column;
+}
 .pieflex1 {
   display: flex;
   flex-direction: column;
@@ -85,6 +89,32 @@
   flex-direction: column;
   align-items: center;
   padding: 50px;
+}
+.piecard1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+}
+.piecard h2{
+  text-align: center;
+  font-size: 12px;
+  color: #FFF;
+  font-family: Roboto;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background-color: #104E28;
+}
+.piecard1 h2{
+  text-align: center;
+  font-size: 12px;
+  color: #FFF;
+  font-family: Roboto;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background-color: #0A4456;
 }
 .piecardinside{
   width: 100%;
@@ -130,11 +160,103 @@ line-height: 26px;
   line-height: 117.152%;
   width: 201px;
 }
+.searchall{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.searchall h2{
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.search{
+  display: flex;
+  width: auto;
+}
+.searchl{
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  width: 70%;
+  padding: 8px 13px;
+}
+.wallcolumn{
+  display: flex;
+  padding-left: 20px; 
+  flex-direction: column;
+  width: 100%;
+}
+.leftwall{
+  width: 100%;
+  padding-left: 30px;
+  padding-top: 30px;
+  padding-right: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.wallcolumn h2{
+  color: #007D3E;
+  font-family: Roboto;
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 34px; /* 130.769% */
+  letter-spacing: 1px;
+  text-transform: uppercase;
+
+}
+.wallcolumn img{
+  display: flex;
+  align-self: flex-end;
+  margin-top: -140px;
+  
+}
+.searchr{
+  width: 30%;
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  padding: 8px 13px;
+}
 .bannerimpact {
   padding-left: 20px;
   padding-right: 20px;
   padding-top: 42px;
   padding-bottom: 20px;
+  width: auto;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+.bannerrevenue {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  width: auto;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+.bannercar {
+  padding-left: 20px;
+  padding-right: 20px;
   width: auto;
 height: 100%;
 display: flex;
@@ -228,6 +350,9 @@ align-items: center;
   font-style: normal;
   font-weight: 400;
   line-height: 26px;
+}
+.Logoimpactwall{
+  width: auto;
 }
 .Logoimpact {
   
@@ -325,6 +450,7 @@ margin: 0 !important;
 display: flex;
 flex-direction: column;
 justify-content: end;
+align-items: start;
 }
 
 .revenue1 p{
@@ -348,6 +474,21 @@ margin: 0 !important;
   margin: 0 !important;
 }
 
+.landmarkcolumn{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.landmarkcolumn p{
+  color: #FFF;
+
+font-family: Roboto;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 26px;
+}
 .revenuecolumn{
   display: flex;
   flex-direction: column;
@@ -382,6 +523,19 @@ font-weight: 700;
 line-height: normal;
   padding: 0;
 }
+
+.SingleBoxDescimpactgrid {
+  color: #FFF;
+text-align: center;
+font-family: Roboto;
+font-size: 28px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+  padding: 0;
+  margin: 0;
+}
+
 .portfolioCard{
   gap:10px
 }
@@ -452,6 +606,10 @@ font-size: 12px;
 font-weight: 400;
 line-height: normal;
 }
+.flex-wall{
+  display: flex;
+  flex-direction: column;
+}
 
 .landscapesectioninner h2{
   color: #FFF;
@@ -495,6 +653,11 @@ line-height: 26px;/* 144.444% */
   text-transform: uppercase;
     
 }
+.landscapesection{
+  padding: 20px;
+  background-size: cover; 
+  height: fit-content;
+}
 .Logoin{
   width: 51px;
   height: 43px;
@@ -507,10 +670,14 @@ line-height: 26px;/* 144.444% */
 color: #FFF;
 
 font-family: Roboto;
-font-size: 18px;
+font-size: 16px;
 font-style: normal;
 font-weight: 400;
 line-height: 26px; /* 144.444% */
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
 }
 
 .SingleBoximpactlightgreen {
@@ -549,10 +716,30 @@ line-height: 26px; /* 144.444% */
     margin-left: -20px;
     width: 176px;
   }
+  .bannerrevenue {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 46px;
+    padding-bottom: 60px;
+    width: auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
   .SingleBoxDescimpactn {
   margin: 0; 
   font-size: 58px;
   
+  }
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .SingleBoxDescimpactgrid {
+
+  font-size: 32px;
   }
   .revenueFlexbtn1{
     padding: 16px 62px;
@@ -570,6 +757,7 @@ line-height: 26px; /* 144.444% */
   .landscapesectioninner{
     max-width: 382px;
   }
+  
   .landscapesectioninner h2{
     color: #FFF;
 
@@ -580,6 +768,26 @@ font-weight: 700;
 line-height: 56px; /* 160% */
 letter-spacing: 2px;
 text-transform: uppercase;
+  }
+  .landmarkcolumn p{
+    color: #FFF;
+  
+  font-family: Roboto;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  }
+  .wallcolumn h2{
+    color: #007D3E;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  
   }
   .revenueFlexbtn2{
     padding: 16px 62px;
@@ -595,6 +803,17 @@ text-transform: uppercase;
     width: auto;
     
   }
+  .Logoimpactwall{
+    width: 638;
+  }
+  .piecard h2{
+    text-align: center;
+    font-size: 28px;
+  }
+  .piecard1 h2{
+    text-align: center;
+    font-size: 22px;
+  }
   .revenue p{
   color: #0A4456;
   font-family: Roboto;
@@ -603,6 +822,34 @@ text-transform: uppercase;
   font-weight: 400;
   line-height: 38px;
   margin: 0 !important;
+  }
+  .searchl{
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    width: 70%;
+    padding: 30px 27px;
+  }
+  .searchall h2{
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+  }
+  .searchr{
+    width: 30%;
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    padding: 30px 27px;
   }
   .revenue2 p{
     color: #0A4456;
@@ -818,6 +1065,12 @@ line-height: normal;
     flex-direction: column;
     align-items: center;
   }
+  .piecard1{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
   
   
   
@@ -920,6 +1173,22 @@ line-height: normal;
     .landscapesection{
       padding: 120px;
     }
+    .bannerrevenue {
+      padding-left: 75px;
+      padding-right: 75px;
+      padding-top: 54px;
+      padding-bottom: 107px;
+      width: auto;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .flex-wall{
+      display: flex;
+      flex-direction: row;
+    }
     .bannerimpactdesc1p p {
       color: #FFF;
       text-align: left;
@@ -931,6 +1200,55 @@ line-height: normal;
       line-height: 36px; 
       max-width: 671px;
     
+    }
+    .searchall h2{
+      color: #FFF;
+      font-family: Roboto;
+      font-size: 45px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+    }
+    .searchl{
+      color: #FFF;
+      font-family: Roboto;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      width: 70%;
+      padding: 42px 65px;
+    }
+    .searchr{
+      width: 30%;
+      color: #FFF;
+      font-family: Roboto;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      padding: 42px 47px;
+      
+    }
+    .wallcolumn{
+      display: flex;
+      padding-left: 45px;
+      flex-direction: column;
+      width: 68.55%;
+    }
+    .leftwall{
+      width: 31.45%;
+    }
+    .landflex{
+      display: flex;
+      flex-direction: row;
+    }
+    .SingleBoxDescimpactgrid {
+
+      font-size: 35px;
+      }
+    .grid-container {
+      grid-template-columns: repeat(3, 1fr);
     }
     .meetimg{
       width: 100%;
@@ -965,7 +1283,19 @@ text-transform: uppercase;
       flex-direction: row;
     }
       
+    .wallcolumn h2{
+      display: flex;
+      color: #007D3E;
+      font-family: Roboto;
+      font-size: 48px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 56px; /* 116.667% */
+      letter-spacing: 2px;
+      text-transform: uppercase;
     
+    }
+
     .SingleBoxTitleimpact {
       font-size: 34px;
      
