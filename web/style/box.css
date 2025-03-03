@@ -185,7 +185,7 @@
         height: 100%;
     
         /* max-height: 880px;  */
-        object-fit: fill;
+        object-fit: cover;
     }
 
     .imageSingle{

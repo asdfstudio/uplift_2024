@@ -912,6 +912,11 @@ line-height: 26px;
   line-height: 26px;
 }
 @media screen and (min-width: 768px) {
+.homeSLider {
+  display: flex;
+  flex-direction: row;
+}}
+@media screen and (min-width: 768px) {
   .homeSLiderContainer-events.riseHero {
     display: block;
   }
@@ -922,6 +927,18 @@ line-height: 26px;
     margin-left: -20px;
     width: 176px;
   }
+  .leftContainer {
+    width: 50.5%;
+    height: 650px;
+    /* position: relative; */
+    display: block;
+}
+.rightContainer {
+  width: 50%;
+  height: 650px;
+  background-position: cover;
+  /* position: relative; */
+}
   .bannerrevenue {
     padding-left: 20px;
     padding-right: 20px;
