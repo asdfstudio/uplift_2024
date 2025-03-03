@@ -865,6 +865,11 @@ line-height: 26px; /* 144.444% */
   display: grid;
   grid-template-columns: repeat(1, 1fr);
 }
+.card3h{
+  height: 350px;
+  object-fit: cover;
+
+}
 .revinc{
   color: #0A4456;
 
@@ -1288,6 +1293,11 @@ line-height: normal;
     max-height: 1030px;
     object-fit: cover;
   }
+  img.imageportrait {
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+}
   .portfolioCard{
     display: flex;
     flex-direction: row;
@@ -1440,13 +1450,10 @@ line-height: normal;
             font-size: 18px;
             }
   .card3h{
-    height: 383px;
+    height: 350px;
 
   }
-  .card6h{
-    height: 364px;
-
-  }
+  
 }
 
 @media screen and (min-width: 1440px) {
