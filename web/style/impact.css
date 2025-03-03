@@ -1293,11 +1293,7 @@ line-height: normal;
     max-height: 1030px;
     object-fit: cover;
   }
-  img.imageportrait {
-    height: auto;
-    width: 100%;
-    object-fit: cover;
-}
+  
   .portfolioCard{
     display: flex;
     flex-direction: row;
