@@ -71,6 +71,12 @@
   display: flex;
   flex-direction: column;
 }
+.landright{
+  width: auto;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+}
 .commentright{
   gap: 30px;
   display: flex;
@@ -593,6 +599,12 @@ margin: 0 !important;
   display: flex;
   flex-direction: column;
   align-items: start;
+  gap: 22px;
+}
+.impactpara{
+  gap: 22px;
+  display: flex;
+  flex-direction: column;
 }
 
 .landmarkcolumn p{
@@ -1290,7 +1302,7 @@ line-height: normal;
   }
   .imageportrait{
     width: 50%;
-    max-height: 1030px;
+    
     object-fit: cover;
   }
   
@@ -1672,6 +1684,10 @@ text-transform: uppercase;
   .pieright{
     width: 50%;
     padding: 110px 60px;
+  }
+  .landright{
+    width: 50%;
+    padding: 56px 71px;
   }
   
   .impact.boxLayout .boxContainer2 {
