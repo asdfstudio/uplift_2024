@@ -1434,6 +1434,18 @@ line-height: normal;
   align-items: center;
   
   }
+  .leftContainer {
+    width: 30.5%;
+    height: 650px;
+    /* position: relative; */
+    display: block;
+}
+.rightContainer {
+  width: 70%;
+  height: 650px;
+  background-position: cover;
+  /* position: relative; */
+}
   .card1 p {
   font-size: 18px;
   }
