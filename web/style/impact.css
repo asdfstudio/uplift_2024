@@ -601,11 +601,6 @@ margin: 0 !important;
   align-items: start;
   gap: 22px;
 }
-.impactpara{
-  gap: 22px;
-  display: flex;
-  flex-direction: column;
-}
 
 .landmarkcolumn p{
   color: #FFF;
