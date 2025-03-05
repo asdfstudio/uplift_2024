@@ -386,7 +386,7 @@ align-items: center;
   left: 30%;
   padding-top: 12px;
   padding-left: 47px;
-  padding-right: 34px;
+  padding-right: 44px;
   padding-bottom: 30px;
   overflow: hidden;
 }
@@ -1043,6 +1043,7 @@ line-height: 26px;
   background-position: cover;
   /* position: relative; */
 }
+
   .bannerrevenue {
     padding-left: 20px;
     padding-right: 20px;
@@ -1291,6 +1292,7 @@ line-height: normal;
   .imagenig{
     width: 622px;
   }
+
   .logoinv{
     display: flex;
     gap: 37px;
@@ -1402,7 +1404,7 @@ line-height: normal;
     flex-direction: row;
   }
   .topContainer {
-    width: 420px;
+    width: 476px;
     
 }
 .revenueFlexbtn{
@@ -1411,7 +1413,7 @@ line-height: normal;
 .topContainerButton{
   display: flex;
   flex-direction: row;
-  gap: 1em;
+  gap: 15px;
 }
 .topContainer {
   width: 476px;
@@ -1624,8 +1626,8 @@ line-height: normal;
     margin-top: 10px;
   }
   .bannerimpactpic{
-    padding-left: 60px;
-    padding-right: 60px;
+    padding-left: 55px;
+    padding-right: 55px;
     padding-top: 34px;
     padding-bottom: 46px;
   }
