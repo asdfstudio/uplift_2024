@@ -1403,10 +1403,6 @@ line-height: normal;
     display: flex;
     flex-direction: row;
   }
-  .topContainer {
-    width: 476px;
-    
-}
 .revenueFlexbtn{
   max-width: 440px;
 }
@@ -1416,7 +1412,7 @@ line-height: normal;
   gap: 15px;
 }
 .topContainer {
-  width: 476px;
+  width: 385px;
   
 }
 .landscapesectioninner p{
