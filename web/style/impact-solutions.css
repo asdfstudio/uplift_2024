@@ -44,6 +44,7 @@
   line-height: 36px;
   letter-spacing: 2px;
   text-transform: uppercase;
+  margin: 0;
 }
 .SingleBoxTitleimpactblue p{
   margin: 0;
@@ -237,6 +238,8 @@
   .SingleBoximpactorange {
     width: auto;
     height: auto;
+    padding-top: 10px;
+    padding-bottom: 10px;
   
   }
   .SingleRowimpact .SingleBoximpact {
@@ -253,6 +256,29 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    height: 335px;
+  
+  }
+  .SingleBoximpactblue1a {
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-right: 30px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 385px;
+  
+  }
+  .SingleBoximpactblue1b {
+    padding-left: 40px;
+    padding-top: 40px;
+    padding-right: 30px;
+    padding-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 315px;
   
   }
 
@@ -261,6 +287,8 @@
   }
   .SingleBoximpactblue {
     padding-left: 60px;
+    padding-top: 49px;
+    padding-bottom: 58px;
     padding-right: 60px;
   }
 
