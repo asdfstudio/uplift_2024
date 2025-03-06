@@ -60,10 +60,7 @@
 }
 @media screen and (max-width: 767px) {
 
-  .boxNewsPadding{
-      padding-left: 20px;
-      padding-right: 20px;
-  }
+  
 
   .boxNewsContainer {
       width: 360px;

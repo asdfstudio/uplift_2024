@@ -89,8 +89,8 @@
 
 .boxPaddingRightWithCenteredText{
     width: 100%;
-    padding-left: 45px;
-    padding-right: 80px;
+    padding-left: 20px;
+    padding-right: 20px;
     padding-top: 40px;
     padding-bottom: 40px;
     display: flex;
@@ -204,6 +204,18 @@
     }
     .boxPaddingRight{
         padding-right: 120px;
+    }
+    .boxPaddingRightWithCenteredText{
+        width: 100%;
+        padding-left: 60px;
+        padding-right: 60px;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 1em;
+        overflow: hidden;
     }
 }
 @media screen and (max-width: 1200px) {

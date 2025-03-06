@@ -55,7 +55,8 @@
     
 }
 .SingleBoximpact {
-  padding: 30px;
+  
+  padding: 43px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -120,11 +121,11 @@
   flex-direction: column;
 }
 .piecard{
-  gap: 35px;
+  gap: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 40px;
+  padding: 20px;
 }
 .piecard2{
   display: flex;
@@ -135,7 +136,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 50px;
+  padding: 20px;
 }
 .piecard h2{
   text-align: center;
@@ -173,6 +174,7 @@
 .upliftlogo{
   display: flex;
   justify-content: end;
+  margin-top: 30px;
 }
 .flexstart p{
   color: #FFF;
@@ -239,9 +241,9 @@ line-height: 26px;
   
 }
 .leftwall{
-  
+  padding-bottom: 60px;
   padding-left: 30px;
-  padding-top: 30px;
+  padding-top: 60px;
   padding-right: 30px;
   display: flex;
   flex-direction: column;
@@ -261,7 +263,7 @@ line-height: 26px;
 .wallcolumn img{
   display: flex;
   align-self: flex-end;
-  margin-top: -110px;
+  margin-top: -60px;
   
 }
 .searchr{
@@ -279,6 +281,19 @@ line-height: 26px;
   padding-left: 20px;
   padding-right: 20px;
   padding-top: 42px;
+  padding-bottom: 20px;
+  width: auto;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+
+}
+.bannerimpactsocial {
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 20px;
   padding-bottom: 20px;
   width: auto;
 height: 100%;
@@ -411,6 +426,17 @@ align-items: center;
   object-fit: fill;
   margin-bottom: -5px;
 }
+.imagesocialmobile{
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.imagesocial{
+  display: none;
+}
+.imagesocialtablet{
+  display: none;
+}
 .imagecar{
   width: 100%;
   height: 100%;
@@ -484,13 +510,14 @@ gap: 30px;
 }
 .Logoimpact2 {
   
-  width: 141px;
+  width: 142px;
+  height: 162px;
   
 }
 .Logoimpactglass {
   
-  height: 113px;
-  width: 190px;
+  width: 208px;
+  height: 125px;
   
 }
 .imagenig{
@@ -592,8 +619,9 @@ margin: 0 !important;
   gap: 22px;
 }
 .revenueFlexbtn1{
-  padding: 16px 62px;
-  background-color: #026F96;color: #FFF;
+  padding: 16px 42px;
+  background-color: #026F96;
+  color: #FFF;
 
   text-align: center;
   font-family: Roboto;
@@ -737,7 +765,9 @@ line-height: normal;
 .portfolioCard{
   gap:10px
 }
-
+.logouplift{
+  height: 80px;
+}
 .bannerimpactdesc1p p {
   color: #FFF;
   text-align: left;
@@ -844,6 +874,11 @@ line-height: normal;
   display: flex;
   flex-direction: column;
 }
+.imageportrait{
+  height: 211px;
+  
+  object-fit: cover;
+}
 
 .landscapesectioninner h2{
   color: #FFF;
@@ -903,7 +938,7 @@ line-height: 26px;/* 144.444% */
   font-size: 28px;
   font-style: normal;
   font-weight: 700;
-  line-height: 56px; /* 116.667% */
+  line-height: 45px; /* 116.667% */
   letter-spacing: 2px;
   text-transform: uppercase;
     
@@ -956,6 +991,7 @@ line-height: 26px; /* 144.444% */
   padding-left: 30px;
   padding-top: 30px;
   padding-right: 30px;
+  padding-bottom: 30px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -964,8 +1000,8 @@ line-height: 26px; /* 144.444% */
   padding-left: 30px;
   padding-top: 30px;
   padding-right: 30px;
-  display: flex
-;
+  padding-bottom: 49px;
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
@@ -1027,6 +1063,7 @@ line-height: 26px;
   .meetimg{
     width: 55%;
   }
+  
   .signdiv{
     margin-left: -20px;
     width: 176px;
@@ -1044,6 +1081,26 @@ line-height: 26px;
   /* position: relative; */
 }
 
+.wallcolumn img{
+  display: flex;
+  align-self: flex-end;
+  margin-top: -110px;
+  
+}
+.upliftlogo{
+  display: flex;
+  justify-content: end;
+  margin-top: 0px;
+}
+.SingleBoximpact {
+  padding: 20px;
+  display: flex;
+  padding-top: 30px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
   .bannerrevenue {
     padding-left: 20px;
     padding-right: 20px;
@@ -1056,15 +1113,42 @@ line-height: 26px;
     justify-content: center;
     align-items: center;
   }
+  .leftwall{
+    padding-bottom: 30px;
+    padding-left: 30px;
+    padding-top: 30px;
+    padding-right: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
   .SingleBoxDescimpactn {
   margin: 0; 
   font-size: 58px;
   
   }
+  .SingleBoximpactblue1b {
+    padding-left: 30px;
+    padding-top: 17px;
+    padding-right: 30px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
   .homeSLider {
     display: flex;
     flex-direction: row;
   }
+  .imagesocialtablet{
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .imagesocialmobile{
+    display: none;
+  }
+  
   .SingleBoxDescimpactng {
     margin: 0; 
     font-size: 58px;
@@ -1361,6 +1445,12 @@ line-height: normal;
     flex-direction: row;
     gap: 40px;
   }
+  .image{
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    margin-bottom: -5px;
+  }
   .bannerimpactdesc1p p {
     color: #FFF;
     text-align: left;
@@ -1395,7 +1485,7 @@ line-height: normal;
   }
   .imageportrait{
     width: 50%;
-    
+    height: auto;
     object-fit: cover;
   }
   
@@ -1432,24 +1522,43 @@ line-height: normal;
   .leftContainer-mobile {
     display: none;
 }
+.logoimpact{
+  margin-top: 16px;
+}
   
   .piecard{
-    
+    padding: 40px;
+    gap: 35px;
     display: flex;
     flex-direction: column;
     align-items: center;
   }
   .piecard1{
-    
+    padding: 50px;
     display: flex;
     flex-direction: column;
     align-items: center;
   }
+  .impactpara p {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
   
+  .bannerimpactsocial {
+    width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
   
+  }
+  .logouplift{
+    height: 110px;
+    margin-top: 20px;
+  }
   
   .signflex{
-    margin-bottom: 70px;
+    margin-bottom: 60px;
     width: 100%;
     display: flex;
     flex-direction: row;
@@ -1513,6 +1622,13 @@ line-height: normal;
     padding-left: 25px;
     font-size: 22px;
   }
+  .bannerimpactsocial{
+    padding-left: 60px;
+    padding-right: 60px;
+    padding-top: 52px;
+    height: 100%;
+    padding-bottom: 70px;
+  }
  
   .bannerimpact{
     padding-left: 60px;
@@ -1526,6 +1642,16 @@ line-height: normal;
     padding-top: 52px;
     padding-bottom: 20px;
   }
+  
+  .imagesocial{
+    display: block;
+    width: 100%;
+    height: 100%;
+  margin-bottom: -5px;
+  }
+  .imagesocialtablet{
+    display: none;
+  }
   .bannerimpactdesc1 {
     padding-bottom: 44px;
     padding-top: 43px;
@@ -1538,6 +1664,9 @@ line-height: normal;
  
   
   }
+  .logoimpact{
+    margin-top: 0px;
+  }
   .bannerimpactpic p {
     
     width: auto;
@@ -1549,6 +1678,12 @@ line-height: normal;
     line-height: 26px; 
       
   }
+  .SingleBoximpact {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
   .card1 i {
     color: #FFF;
   
@@ -1558,8 +1693,24 @@ line-height: normal;
   font-weight: 400;
   line-height: normal;
   }
+  .logouplift{
+    height: 140px;
+    margin-top: 40px;
+  }
+  .Logoimpact2 {
+  
+    width: 192px;
+    height: 192px;
+    
+  }
+  .Logoimpactglass {
+    
+    height: 192px;
+    width: 313px;
+    
+  }
   .imagecar{
-    width: 1098px;
+    width: 1000px;
     height: 991px;
     object-fit: fill;
     margin-bottom: 0px;
@@ -2041,6 +2192,7 @@ text-transform: uppercase;
   .signflex{
     display: flex;
     width: 100%;
+    margin-bottom: 70px;
     justify-content: space-between;
 
   }

@@ -50,6 +50,32 @@
 
     cursor: pointer;
 }
+.boxButtonexplore {
+    background: #FF8201;
+    width: 335px;
+    padding-left: 40px;
+    padding-right: 40px;
+    height: 45px;
+    border-radius: 23px;
+    border: 2px;
+    color: #fff;
+
+    font-family: var( --font-family-roboto);
+    font-style: normal;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 16px;
+    text-align: center;
+    letter-spacing: 1.55556px;
+    text-transform: uppercase;
+
+    left: 0%;
+    right: 0%;
+    top: 0%;
+    bottom: 10%;
+
+    cursor: pointer;
+}
 
 .boxButtonDonate {
     background: #FF8201;
@@ -214,6 +240,32 @@
         line-height: normal;
         letter-spacing: 1.531px;
         text-transform: uppercase;
+    }
+    .boxButtonexplore {
+        background: #FF8201;
+        width: 288px;
+        padding-left: 40px;
+        padding-right: 40px;
+        height: 45px;
+        border-radius: 23px;
+        border: 2px;
+        color: #fff;
+    
+        font-family: var( --font-family-roboto);
+        font-style: normal;
+        font-weight: 900;
+        font-size: 14px;
+        line-height: 16px;
+        text-align: center;
+        letter-spacing: 1.55556px;
+        text-transform: uppercase;
+    
+        left: 0%;
+        right: 0%;
+        top: 0%;
+        bottom: 10%;
+    
+        cursor: pointer;
     }
     .whiteButton {
         width: 100%;

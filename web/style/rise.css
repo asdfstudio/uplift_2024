@@ -298,9 +298,9 @@ training structure
 }
 
 .riseTrainingStructure .boxPaddingRightWithCenteredText {
-  padding-left: 16px;
-  padding-right: 16px;
-  padding-top: 59px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  
 }
 
 .riseTrainingStructure .boxContainer:nth-of-type(2) div a button {
@@ -372,8 +372,8 @@ training structure
     line-height: 26px; /* 162.5% */
   }
   .riseTrainingStructure .boxPaddingRightWithCenteredText {
-    padding-left: 26px;
-    padding-right: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
   .riseTrainingStructure .boxContainer:nth-of-type(1) img {
@@ -508,7 +508,20 @@ incentives
   line-height: 26px; /* 162.5% */
 }
 .riseIncentives .boxPaddingRightWithCenteredText {
-  padding: 0px 16px;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.riseIncentives .boxTitle {
+  color: #114f29;
+  font-family: Roboto;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 45px; /* 160.714% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .riseIncentives .boxContainer:nth-of-type(2) div a button {
@@ -532,7 +545,7 @@ incentives
   height: 699px;
 }
 .boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
-  margin-bottom: 20px;
+  margin-bottom: 80px;
 }
 .boxLayout.riseIncentives
   .boxContainer:nth-of-type(2)
@@ -573,7 +586,7 @@ incentives
   }
 
   .boxLayout.riseIncentives .boxContainer:nth-of-type(2) .boxTitle {
-    margin-bottom: 20px;
+    margin-bottom: 40px;
   }
 
   .boxLayout.riseIncentives
@@ -587,10 +600,10 @@ incentives
   .riseIncentives .boxTitle {
     color: #114f29;
     font-family: Roboto;
-    font-size: 34px;
+    font-size: 35px;
     font-style: normal;
     font-weight: 700;
-    line-height: 40px; /* 117.647% */
+    line-height: 56px; /* 117.647% */
     letter-spacing: 2px;
     text-transform: uppercase;
   }
@@ -604,8 +617,8 @@ incentives
     line-height: 26px; /* 162.5% */
   }
   .riseIncentives .boxPaddingRightWithCenteredText {
-    padding-right: 12px;
-    padding-left: 0px;
+    padding-right: 20px;
+    padding-left: 20px;
   }
   .riseIncentives .boxContainer:nth-of-type(2) img {
     object-fit: cover;
@@ -651,6 +664,7 @@ incentives
     line-height: normal;
     text-transform: uppercase;
     margin-bottom: 28px;
+    margin-bottom: 20px;
   }
 
   .riseIncentives .boxInfo {
@@ -671,9 +685,11 @@ incentives
   }
 
   .riseIncentives .boxPaddingRightWithCenteredText {
-    padding-right: 55.55px;
-    padding-left: 55.55px;
+    padding-left: 60px;
+    padding-right: 60px;
   }
+  
+  
 
   .riseIncentives .boxContainer:nth-of-type(2) img {
     object-fit: cover;
@@ -682,6 +698,16 @@ incentives
   /* here2  */
   .riseIncentives .boxContainer:nth-of-type(2) div a button {
     width: 335px;
+  }
+  .riseIncentives .boxTitle {
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
   }
 }
 
