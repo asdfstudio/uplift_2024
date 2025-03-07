@@ -1117,6 +1117,18 @@ line-height: 26px;
     justify-content: center;
     align-items: center;
   }
+  .bannerimpact h2 {
+    
+    color: #FFF;
+    font-family: Roboto;
+    font-size: 35px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 56px; /* 116.667% */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+      
+  }
   .leftwall{
     padding-bottom: 30px;
     padding-left: 30px;
