@@ -950,7 +950,7 @@ line-height: 26px;/* 144.444% */
   font-size: 28px;
   font-style: normal;
   font-weight: 700;
-  line-height: 56px; /* 116.667% */
+  line-height: 45px; /* 116.667% */
   letter-spacing: 2px;
   text-transform: uppercase;
     
@@ -1513,6 +1513,18 @@ line-height: normal;
 .topContainer {
   width: 385px;
   
+}
+.bannerimpact5 h2 {
+    
+  color: #FFF;
+  font-family: Roboto;
+  font-size: 35px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 56px; /* 116.667% */
+  letter-spacing: 2px;
+  text-transform: uppercase;
+    
 }
 .landscapesectioninner p{
   color: #FFF;
