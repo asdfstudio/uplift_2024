@@ -21,7 +21,7 @@
                             <div class="dropdown">
                                 <button class="dropbtn" id="aboutButton">
                                     {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="https://upliftnw.org/about_us">  
+                                    <a href="{{ headerDestination ? headerDestination.url : '#' }}">  
                                         {{navlink.headerNavName}}
                                     </a>
                                     <i class="fa fa-angle-down"></i>
@@ -32,11 +32,11 @@
                                         {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
 
                                         {% if headerSubDestination and headerSubDestination.url %}
-                                            <a href="#" class="PartnesSmoothScroll">
+                                            <a href="{{ headerSubDestination.url }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
                                                 {{ subLink.subNavName }}
                                             </a>
                                         {% elseif headerSubDestinationUrl %}
-                                            <a href="#" class="PartnesSmoothScroll">
+                                            <a href="{{ headerSubDestinationUrl }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
                                                 {{ subLink.subNavName }}
                                             </a>
                                         {% else %}
@@ -53,11 +53,11 @@
                                 {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
 
                                 {% if headerDestination and headerDestination.url %}
-                                    <a href="#" class="singleNav">
+                                    <a href="{{ headerDestination.url }}" class="singleNav">
                                         {{ navlink.headerNavName }}
                                     </a>
                                 {% elseif headerUrl %}
-                                    <a href="#" class="singleNav">
+                                    <a href="{{ headerUrl }}" class="singleNav">
                                         {{ navlink.headerNavName }}
                                     </a>
                                 {% else %}
