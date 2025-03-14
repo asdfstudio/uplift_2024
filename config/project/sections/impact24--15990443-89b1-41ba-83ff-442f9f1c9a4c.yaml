@@ -1,7 +1,7 @@
 defaultPlacement: end
 enableVersioning: true
-handle: impactReport24
-name: 'Impact Report 24'
+handle: impact24
+name: impact24
 propagationMethod: all
 siteSettings:
   ef5b69f1-c824-43fb-bccc-09e6144f853e: # uplift

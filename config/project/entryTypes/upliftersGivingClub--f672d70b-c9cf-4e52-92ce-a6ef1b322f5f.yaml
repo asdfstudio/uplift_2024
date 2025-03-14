@@ -1,5 +1,5 @@
 fieldLayouts:
-  c7472246-7099-4d59-a1d5-16cbd6684304:
+  e662d898-7348-47dc-945b-b45d38ec518c:
     tabs:
       -
         elementCondition: null
@@ -27,17 +27,17 @@ fieldLayouts:
             tip: null
             title: null
             type: craft\fieldlayoutelements\entries\EntryTitleField
-            uid: 7da47b76-b277-4545-9ed9-ba4d2a264b89
+            uid: 20607135-0627-4c92-ac21-4447de66fd6a
             userCondition: null
             warning: null
             width: 100
         name: Content
-        uid: 4f6533db-eb13-4421-a0f7-8acbb9f7980c
+        uid: f4365a69-257e-4a01-bb37-514b6b75e69e
         userCondition: null
-handle: impactReport24
+handle: upliftersGivingClub
 hasTitleField: false
-name: 'Impact Report 24'
-section: 276c130f-4e9f-46af-a0d9-815a84ccc2cb # Impact Report 24
+name: 'Uplifters Giving Club'
+section: 832f3722-6f73-4d07-a498-6389e3a07d60 # Uplifters Giving Club
 showStatusField: true
 slugTranslationKeyFormat: null
 slugTranslationMethod: site
