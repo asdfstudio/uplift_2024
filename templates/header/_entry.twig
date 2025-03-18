@@ -16,59 +16,61 @@
         <nav class="nav-bar">
             <div>
                 <ul>
-                    {% for navlink in header.headerNavlink.all() %}
-                        {% if navlink.headerSubNav.all %}
-                            <div class="dropdown">
-                                <button class="dropbtn" id="aboutButton">
-                                    {% set headerDestination = navlink.headerNavDestination.one() %}
-                                    <a href="{{ headerDestination ? headerDestination.url : '#' }}">  
-                                        {{navlink.headerNavName}}
-                                    </a>
-                                    <i class="fa fa-angle-down"></i>
-                                </button>
-                               <div class="dropdown-content">
-                                    {% for subLink in navlink.headerSubNav.all %}
-                                        {% set headerSubDestination = subLink.subNavDestination ? subLink.subNavDestination.one() : null %}
-                                        {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
+                   {% for navlink in header.headerNavlink.all() %}
+    {% set headerDestination = navlink.headerNavDestination ? navlink.headerNavDestination.one() : null %}
+    {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
+    
+    {% if navlink.headerSubNav.all %}
+        <div class="dropdown">
+            <button class="dropbtn" id="aboutButton"
+                {% if headerDestination and headerDestination.url %}
+                    onclick="window.location.href='{{ headerDestination.url }}'"
+                {% elseif headerUrl %}
+                    onclick="window.location.href='{{ headerUrl }}'"
+                {% endif %}
+            >
+                {{ navlink.headerNavName }}
+                <i class="fa fa-angle-down"></i>
+            </button>
+            <div class="dropdown-content">
+                {% for subLink in navlink.headerSubNav.all %}
+                    {% set headerSubDestination = subLink.subNavDestination ? subLink.subNavDestination.one() : null %}
+                    {% set headerSubDestinationUrl = subLink.subNavUrl is string ? subLink.subNavUrl : null %}
 
-                                        {% if headerSubDestination and headerSubDestination.url %}
-                                            <a href="{{ headerSubDestination.url }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
-                                                {{ subLink.subNavName }}
-                                            </a>
-                                        {% elseif headerSubDestinationUrl %}
-                                            <a href="{{ headerSubDestinationUrl }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
-                                                {{ subLink.subNavName }}
-                                            </a>
-                                        {% else %}
-                                            <a href="#" class="PartnesSmoothScroll">
-                                                {{ subLink.subNavName }}
-                                            </a>
-                                        {% endif %}
-                                    {% endfor %}
-                                </div>
-                            </div>
-                        {% else %}
-                           <li>
-                                {% set headerDestination = navlink.headerNavDestination ? navlink.headerNavDestination.one() : null %}
-                                {% set headerUrl = navlink.headerUrlDestination is string ? navlink.headerUrlDestination : null %}
-
-                                {% if headerDestination and headerDestination.url %}
-                                    <a href="{{ headerDestination.url }}" class="singleNav">
-                                        {{ navlink.headerNavName }}
-                                    </a>
-                                {% elseif headerUrl %}
-                                    <a href="{{ headerUrl }}" class="singleNav">
-                                        {{ navlink.headerNavName }}
-                                    </a>
-                                {% else %}
-                                    <a href="#" class="singleNav">
-                                        {{ navlink.headerNavName }}
-                                    </a>
-                                {% endif %}
-                            </li>
-
-                        {% endif %}    
-                    {% endfor %}
+                    {% if headerSubDestination and headerSubDestination.url %}
+                        <a href="{{ headerSubDestination.url }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                            {{ subLink.subNavName }}
+                        </a>
+                    {% elseif headerSubDestinationUrl %}
+                        <a href="{{ headerSubDestinationUrl }}{{ subLink.subSmoothScrolling }}" class="PartnesSmoothScroll">
+                            {{ subLink.subNavName }}
+                        </a>
+                    {% else %}
+                        <a href="#" class="PartnesSmoothScroll">
+                            {{ subLink.subNavName }}
+                        </a>
+                    {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    {% else %}
+        <li>
+            {% if headerDestination and headerDestination.url %}
+                <a href="{{ headerDestination.url }}" class="singleNav">
+                    {{ navlink.headerNavName }}
+                </a>
+            {% elseif headerUrl %}
+                <a href="{{ headerUrl }}" class="singleNav">
+                    {{ navlink.headerNavName }}
+                </a>
+            {% else %}
+                <a href="#" class="singleNav">
+                    {{ navlink.headerNavName }}
+                </a>
+            {% endif %}
+        </li>
+    {% endif %}
+{% endfor %}
                 </ul>
             </div>
 
